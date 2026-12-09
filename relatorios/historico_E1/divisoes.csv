@@ -1,0 +1,553 @@
+event_id,kickoff,divisao
+E1|2024-08-09|Blackburn|Derby,2024-08-09 19:00:00+00:00,treino
+E1|2024-08-09|Preston|Sheffield United,2024-08-09 19:00:00+00:00,treino
+E1|2024-08-10|Cardiff|Sunderland,2024-08-10 11:30:00+00:00,treino
+E1|2024-08-10|Hull|Bristol City,2024-08-10 11:30:00+00:00,treino
+E1|2024-08-10|Leeds|Portsmouth,2024-08-10 11:30:00+00:00,treino
+E1|2024-08-10|Middlesbrough|Swansea,2024-08-10 11:30:00+00:00,treino
+E1|2024-08-10|Millwall|Watford,2024-08-10 11:30:00+00:00,treino
+E1|2024-08-10|Oxford|Norwich,2024-08-10 11:30:00+00:00,treino
+E1|2024-08-10|QPR|West Brom,2024-08-10 11:30:00+00:00,treino
+E1|2024-08-10|Stoke|Coventry,2024-08-10 11:30:00+00:00,treino
+E1|2024-08-11|Sheffield Weds|Plymouth,2024-08-11 15:00:00+00:00,treino
+E1|2024-08-12|Luton|Burnley,2024-08-12 19:00:00+00:00,treino
+E1|2024-08-16|Coventry|Oxford,2024-08-16 19:00:00+00:00,treino
+E1|2024-08-17|Derby|Middlesbrough,2024-08-17 11:30:00+00:00,treino
+E1|2024-08-17|Portsmouth|Luton,2024-08-17 11:30:00+00:00,treino
+E1|2024-08-17|West Brom|Leeds,2024-08-17 11:30:00+00:00,treino
+E1|2024-08-17|Bristol City|Millwall,2024-08-17 14:00:00+00:00,treino
+E1|2024-08-17|Burnley|Cardiff,2024-08-17 14:00:00+00:00,treino
+E1|2024-08-17|Norwich|Blackburn,2024-08-17 14:00:00+00:00,treino
+E1|2024-08-17|Plymouth|Hull,2024-08-17 14:00:00+00:00,treino
+E1|2024-08-17|Sheffield United|QPR,2024-08-17 14:00:00+00:00,treino
+E1|2024-08-17|Swansea|Preston,2024-08-17 14:00:00+00:00,treino
+E1|2024-08-17|Watford|Stoke,2024-08-17 14:00:00+00:00,treino
+E1|2024-08-18|Sunderland|Sheffield Weds,2024-08-18 11:00:00+00:00,treino
+E1|2024-08-23|Sheffield Weds|Leeds,2024-08-23 19:00:00+00:00,treino
+E1|2024-08-24|Bristol City|Coventry,2024-08-24 11:30:00+00:00,treino
+E1|2024-08-24|Hull|Millwall,2024-08-24 11:30:00+00:00,treino
+E1|2024-08-24|QPR|Plymouth,2024-08-24 11:30:00+00:00,treino
+E1|2024-08-24|Blackburn|Oxford,2024-08-24 14:00:00+00:00,treino
+E1|2024-08-24|Middlesbrough|Portsmouth,2024-08-24 14:00:00+00:00,treino
+E1|2024-08-24|Norwich|Sheffield United,2024-08-24 14:00:00+00:00,treino
+E1|2024-08-24|Preston|Luton,2024-08-24 14:00:00+00:00,treino
+E1|2024-08-24|Stoke|West Brom,2024-08-24 14:00:00+00:00,treino
+E1|2024-08-24|Sunderland|Burnley,2024-08-24 14:00:00+00:00,treino
+E1|2024-08-24|Watford|Derby,2024-08-24 14:00:00+00:00,treino
+E1|2024-08-25|Swansea|Cardiff,2024-08-25 14:00:00+00:00,treino
+E1|2024-08-30|Luton|QPR,2024-08-30 19:00:00+00:00,treino
+E1|2024-08-31|Burnley|Blackburn,2024-08-31 11:30:00+00:00,treino
+E1|2024-08-31|Cardiff|Middlesbrough,2024-08-31 11:30:00+00:00,treino
+E1|2024-08-31|Coventry|Norwich,2024-08-31 11:30:00+00:00,treino
+E1|2024-08-31|Derby|Bristol City,2024-08-31 14:00:00+00:00,treino
+E1|2024-08-31|Leeds|Hull,2024-08-31 14:00:00+00:00,treino
+E1|2024-08-31|Millwall|Sheffield Weds,2024-08-31 14:00:00+00:00,treino
+E1|2024-08-31|Oxford|Preston,2024-08-31 14:00:00+00:00,treino
+E1|2024-08-31|Plymouth|Stoke,2024-08-31 14:00:00+00:00,treino
+E1|2024-08-31|Portsmouth|Sunderland,2024-08-31 14:00:00+00:00,treino
+E1|2024-08-31|West Brom|Swansea,2024-08-31 14:00:00+00:00,treino
+E1|2024-09-01|Sheffield United|Watford,2024-09-01 14:00:00+00:00,treino
+E1|2024-09-13|Hull|Sheffield United,2024-09-13 19:00:00+00:00,treino
+E1|2024-09-14|Leeds|Burnley,2024-09-14 11:30:00+00:00,treino
+E1|2024-09-14|Millwall|Luton,2024-09-14 11:30:00+00:00,treino
+E1|2024-09-14|Oxford|Stoke,2024-09-14 11:30:00+00:00,treino
+E1|2024-09-14|Blackburn|Bristol City,2024-09-14 14:00:00+00:00,treino
+E1|2024-09-14|Derby|Cardiff,2024-09-14 14:00:00+00:00,treino
+E1|2024-09-14|Middlesbrough|Preston,2024-09-14 14:00:00+00:00,treino
+E1|2024-09-14|Plymouth|Sunderland,2024-09-14 14:00:00+00:00,treino
+E1|2024-09-14|Sheffield Weds|QPR,2024-09-14 14:00:00+00:00,treino
+E1|2024-09-14|Swansea|Norwich,2024-09-14 14:00:00+00:00,treino
+E1|2024-09-14|Watford|Coventry,2024-09-14 14:00:00+00:00,treino
+E1|2024-09-15|Portsmouth|West Brom,2024-09-15 14:00:00+00:00,treino
+E1|2024-09-20|Stoke|Hull,2024-09-20 19:00:00+00:00,treino
+E1|2024-09-21|Norwich|Watford,2024-09-21 11:30:00+00:00,treino
+E1|2024-09-21|QPR|Millwall,2024-09-21 11:30:00+00:00,treino
+E1|2024-09-21|Sunderland|Middlesbrough,2024-09-21 11:30:00+00:00,treino
+E1|2024-09-21|Bristol City|Oxford,2024-09-21 14:00:00+00:00,treino
+E1|2024-09-21|Burnley|Portsmouth,2024-09-21 14:00:00+00:00,treino
+E1|2024-09-21|Cardiff|Leeds,2024-09-21 14:00:00+00:00,treino
+E1|2024-09-21|Coventry|Swansea,2024-09-21 14:00:00+00:00,treino
+E1|2024-09-21|Luton|Sheffield Weds,2024-09-21 14:00:00+00:00,treino
+E1|2024-09-21|Sheffield United|Derby,2024-09-21 14:00:00+00:00,treino
+E1|2024-09-21|West Brom|Plymouth,2024-09-21 14:00:00+00:00,treino
+E1|2024-09-22|Preston|Blackburn,2024-09-22 11:00:00+00:00,treino
+E1|2024-09-27|Plymouth|Luton,2024-09-27 19:00:00+00:00,treino
+E1|2024-09-28|Blackburn|QPR,2024-09-28 11:30:00+00:00,treino
+E1|2024-09-28|Derby|Norwich,2024-09-28 11:30:00+00:00,treino
+E1|2024-09-28|Sheffield Weds|West Brom,2024-09-28 11:30:00+00:00,treino
+E1|2024-09-28|Hull|Cardiff,2024-09-28 14:00:00+00:00,treino
+E1|2024-09-28|Leeds|Coventry,2024-09-28 14:00:00+00:00,treino
+E1|2024-09-28|Middlesbrough|Stoke,2024-09-28 14:00:00+00:00,treino
+E1|2024-09-28|Millwall|Preston,2024-09-28 14:00:00+00:00,treino
+E1|2024-09-28|Oxford|Burnley,2024-09-28 14:00:00+00:00,treino
+E1|2024-09-28|Portsmouth|Sheffield United,2024-09-28 14:00:00+00:00,treino
+E1|2024-09-28|Watford|Sunderland,2024-09-28 14:00:00+00:00,treino
+E1|2024-09-29|Swansea|Bristol City,2024-09-29 14:00:00+00:00,treino
+E1|2024-10-01|Burnley|Plymouth,2024-10-01 18:45:00+00:00,treino
+E1|2024-10-01|Cardiff|Millwall,2024-10-01 18:45:00+00:00,treino
+E1|2024-10-01|Coventry|Blackburn,2024-10-01 18:45:00+00:00,treino
+E1|2024-10-01|Luton|Oxford,2024-10-01 18:45:00+00:00,treino
+E1|2024-10-01|Norwich|Leeds,2024-10-01 18:45:00+00:00,treino
+E1|2024-10-01|QPR|Hull,2024-10-01 18:45:00+00:00,treino
+E1|2024-10-01|Sunderland|Derby,2024-10-01 18:45:00+00:00,treino
+E1|2024-10-01|West Brom|Middlesbrough,2024-10-01 18:45:00+00:00,treino
+E1|2024-10-02|Preston|Watford,2024-10-02 18:45:00+00:00,treino
+E1|2024-10-02|Sheffield United|Swansea,2024-10-02 18:45:00+00:00,treino
+E1|2024-10-02|Stoke|Portsmouth,2024-10-02 18:45:00+00:00,treino
+E1|2024-10-02|Bristol City|Sheffield Weds,2024-10-02 19:00:00+00:00,treino
+E1|2024-10-04|Sunderland|Leeds,2024-10-04 19:00:00+00:00,treino
+E1|2024-10-05|Burnley|Preston,2024-10-05 11:30:00+00:00,treino
+E1|2024-10-05|Norwich|Hull,2024-10-05 11:30:00+00:00,treino
+E1|2024-10-05|Portsmouth|Oxford,2024-10-05 11:30:00+00:00,treino
+E1|2024-10-05|Coventry|Sheffield Weds,2024-10-05 14:00:00+00:00,treino
+E1|2024-10-05|Derby|QPR,2024-10-05 14:00:00+00:00,treino
+E1|2024-10-05|Plymouth|Blackburn,2024-10-05 14:00:00+00:00,treino
+E1|2024-10-05|Sheffield United|Luton,2024-10-05 14:00:00+00:00,treino
+E1|2024-10-05|Swansea|Stoke,2024-10-05 14:00:00+00:00,treino
+E1|2024-10-05|Watford|Middlesbrough,2024-10-05 14:00:00+00:00,treino
+E1|2024-10-05|West Brom|Millwall,2024-10-05 14:00:00+00:00,treino
+E1|2024-10-06|Bristol City|Cardiff,2024-10-06 14:00:00+00:00,treino
+E1|2024-10-18|Leeds|Sheffield United,2024-10-18 19:00:00+00:00,treino
+E1|2024-10-19|Cardiff|Plymouth,2024-10-19 11:30:00+00:00,treino
+E1|2024-10-19|Luton|Watford,2024-10-19 11:30:00+00:00,treino
+E1|2024-10-19|Oxford|West Brom,2024-10-19 11:30:00+00:00,treino
+E1|2024-10-19|Preston|Coventry,2024-10-19 11:30:00+00:00,treino
+E1|2024-10-19|Blackburn|Swansea,2024-10-19 14:00:00+00:00,treino
+E1|2024-10-19|Middlesbrough|Bristol City,2024-10-19 14:00:00+00:00,treino
+E1|2024-10-19|Millwall|Derby,2024-10-19 14:00:00+00:00,treino
+E1|2024-10-19|QPR|Portsmouth,2024-10-19 14:00:00+00:00,treino
+E1|2024-10-19|Sheffield Weds|Burnley,2024-10-19 14:00:00+00:00,treino
+E1|2024-10-19|Stoke|Norwich,2024-10-19 14:00:00+00:00,treino
+E1|2024-10-20|Hull|Sunderland,2024-10-20 14:00:00+00:00,treino
+E1|2024-10-22|Cardiff|Portsmouth,2024-10-22 18:45:00+00:00,treino
+E1|2024-10-22|Leeds|Watford,2024-10-22 18:45:00+00:00,treino
+E1|2024-10-22|Oxford|Derby,2024-10-22 18:45:00+00:00,treino
+E1|2024-10-22|Preston|Norwich,2024-10-22 18:45:00+00:00,treino
+E1|2024-10-22|Sheffield Weds|Swansea,2024-10-22 18:45:00+00:00,treino
+E1|2024-10-22|Stoke|Bristol City,2024-10-22 18:45:00+00:00,treino
+E1|2024-10-22|QPR|Coventry,2024-10-22 19:00:00+00:00,treino
+E1|2024-10-23|Blackburn|West Brom,2024-10-23 18:45:00+00:00,treino
+E1|2024-10-23|Hull|Burnley,2024-10-23 18:45:00+00:00,treino
+E1|2024-10-23|Luton|Sunderland,2024-10-23 18:45:00+00:00,treino
+E1|2024-10-23|Millwall|Plymouth,2024-10-23 18:45:00+00:00,treino
+E1|2024-10-23|Middlesbrough|Sheffield United,2024-10-23 19:00:00+00:00,treino
+E1|2024-10-25|Portsmouth|Sheffield Weds,2024-10-25 19:00:00+00:00,treino
+E1|2024-10-26|Bristol City|Leeds,2024-10-26 11:30:00+00:00,treino
+E1|2024-10-26|Coventry|Luton,2024-10-26 11:30:00+00:00,treino
+E1|2024-10-26|Watford|Blackburn,2024-10-26 11:30:00+00:00,treino
+E1|2024-10-26|Burnley|QPR,2024-10-26 14:00:00+00:00,treino
+E1|2024-10-26|Derby|Hull,2024-10-26 14:00:00+00:00,treino
+E1|2024-10-26|Plymouth|Preston,2024-10-26 14:00:00+00:00,treino
+E1|2024-10-26|Sheffield United|Stoke,2024-10-26 14:00:00+00:00,treino
+E1|2024-10-26|Sunderland|Oxford,2024-10-26 14:00:00+00:00,treino
+E1|2024-10-26|Swansea|Millwall,2024-10-26 14:00:00+00:00,treino
+E1|2024-10-26|West Brom|Cardiff,2024-10-26 14:00:00+00:00,treino
+E1|2024-10-27|Norwich|Middlesbrough,2024-10-27 15:00:00+00:00,treino
+E1|2024-11-01|Luton|West Brom,2024-11-01 20:00:00+00:00,treino
+E1|2024-11-02|Blackburn|Sheffield United,2024-11-02 12:30:00+00:00,treino
+E1|2024-11-02|Oxford|Swansea,2024-11-02 12:30:00+00:00,treino
+E1|2024-11-02|Stoke|Derby,2024-11-02 12:30:00+00:00,treino
+E1|2024-11-02|Cardiff|Norwich,2024-11-02 15:00:00+00:00,treino
+E1|2024-11-02|Hull|Portsmouth,2024-11-02 15:00:00+00:00,treino
+E1|2024-11-02|Leeds|Plymouth,2024-11-02 15:00:00+00:00,treino
+E1|2024-11-02|Middlesbrough|Coventry,2024-11-02 15:00:00+00:00,treino
+E1|2024-11-02|Preston|Bristol City,2024-11-02 15:00:00+00:00,treino
+E1|2024-11-02|QPR|Sunderland,2024-11-02 15:00:00+00:00,treino
+E1|2024-11-02|Sheffield Weds|Watford,2024-11-02 15:00:00+00:00,treino
+E1|2024-11-03|Millwall|Burnley,2024-11-03 15:00:00+00:00,treino
+E1|2024-11-05|Bristol City|Sheffield United,2024-11-05 19:45:00+00:00,treino
+E1|2024-11-05|Oxford|Hull,2024-11-05 19:45:00+00:00,treino
+E1|2024-11-05|QPR|Middlesbrough,2024-11-05 19:45:00+00:00,treino
+E1|2024-11-05|Sheffield Weds|Norwich,2024-11-05 19:45:00+00:00,treino
+E1|2024-11-05|Plymouth|Portsmouth,2024-11-05 20:00:00+00:00,treino
+E1|2024-11-05|Swansea|Watford,2024-11-05 20:00:00+00:00,treino
+E1|2024-11-06|Blackburn|Stoke,2024-11-06 19:45:00+00:00,treino
+E1|2024-11-06|Coventry|Derby,2024-11-06 19:45:00+00:00,treino
+E1|2024-11-06|Millwall|Leeds,2024-11-06 19:45:00+00:00,treino
+E1|2024-11-06|Luton|Cardiff,2024-11-06 20:00:00+00:00,treino
+E1|2024-11-06|Preston|Sunderland,2024-11-06 20:00:00+00:00,treino
+E1|2024-11-07|West Brom|Burnley,2024-11-07 20:00:00+00:00,treino
+E1|2024-11-08|Watford|Oxford,2024-11-08 20:00:00+00:00,treino
+E1|2024-11-09|Cardiff|Blackburn,2024-11-09 12:30:00+00:00,treino
+E1|2024-11-09|Middlesbrough|Luton,2024-11-09 12:30:00+00:00,treino
+E1|2024-11-09|Stoke|Millwall,2024-11-09 12:30:00+00:00,treino
+E1|2024-11-09|Derby|Plymouth,2024-11-09 15:00:00+00:00,treino
+E1|2024-11-09|Leeds|QPR,2024-11-09 15:00:00+00:00,treino
+E1|2024-11-09|Norwich|Bristol City,2024-11-09 15:00:00+00:00,treino
+E1|2024-11-09|Portsmouth|Preston,2024-11-09 15:00:00+00:00,treino
+E1|2024-11-09|Sunderland|Coventry,2024-11-09 15:00:00+00:00,treino
+E1|2024-11-10|Sheffield United|Sheffield Weds,2024-11-10 12:30:00+00:00,treino
+E1|2024-11-10|Hull|West Brom,2024-11-10 13:00:00+00:00,treino
+E1|2024-11-10|Burnley|Swansea,2024-11-10 15:00:00+00:00,treino
+E1|2024-11-22|Plymouth|Watford,2024-11-22 20:00:00+00:00,treino
+E1|2024-11-23|Bristol City|Burnley,2024-11-23 12:30:00+00:00,treino
+E1|2024-11-23|Coventry|Sheffield United,2024-11-23 12:30:00+00:00,treino
+E1|2024-11-23|Sheffield Weds|Cardiff,2024-11-23 12:30:00+00:00,treino
+E1|2024-11-23|Luton|Hull,2024-11-23 15:00:00+00:00,treino
+E1|2024-11-23|Millwall|Sunderland,2024-11-23 15:00:00+00:00,treino
+E1|2024-11-23|Oxford|Middlesbrough,2024-11-23 15:00:00+00:00,treino
+E1|2024-11-23|Preston|Derby,2024-11-23 15:00:00+00:00,treino
+E1|2024-11-23|QPR|Stoke,2024-11-23 15:00:00+00:00,treino
+E1|2024-11-23|West Brom|Norwich,2024-11-23 15:00:00+00:00,treino
+E1|2024-11-24|Swansea|Leeds,2024-11-24 15:00:00+00:00,treino
+E1|2024-11-26|Burnley|Coventry,2024-11-26 19:45:00+00:00,treino
+E1|2024-11-26|Hull|Sheffield Weds,2024-11-26 19:45:00+00:00,treino
+E1|2024-11-26|Norwich|Plymouth,2024-11-26 19:45:00+00:00,treino
+E1|2024-11-26|Sheffield United|Oxford,2024-11-26 19:45:00+00:00,treino
+E1|2024-11-26|Stoke|Preston,2024-11-26 19:45:00+00:00,treino
+E1|2024-11-26|Watford|Bristol City,2024-11-26 19:45:00+00:00,treino
+E1|2024-11-26|Sunderland|West Brom,2024-11-26 20:00:00+00:00,treino
+E1|2024-11-27|Cardiff|QPR,2024-11-27 19:45:00+00:00,treino
+E1|2024-11-27|Leeds|Luton,2024-11-27 19:45:00+00:00,treino
+E1|2024-11-27|Middlesbrough|Blackburn,2024-11-27 19:45:00+00:00,treino
+E1|2024-11-27|Derby|Swansea,2024-11-27 20:00:00+00:00,treino
+E1|2024-11-29|Sheffield United|Sunderland,2024-11-29 20:00:00+00:00,treino
+E1|2024-11-30|Middlesbrough|Hull,2024-11-30 12:30:00+00:00,treino
+E1|2024-11-30|Oxford|Millwall,2024-11-30 12:30:00+00:00,treino
+E1|2024-11-30|Watford|QPR,2024-11-30 12:30:00+00:00,treino
+E1|2024-11-30|Blackburn|Leeds,2024-11-30 13:30:00+00:00,treino
+E1|2024-11-30|Bristol City|Plymouth,2024-11-30 15:00:00+00:00,treino
+E1|2024-11-30|Coventry|Cardiff,2024-11-30 15:00:00+00:00,treino
+E1|2024-11-30|Norwich|Luton,2024-11-30 15:00:00+00:00,treino
+E1|2024-11-30|Preston|West Brom,2024-11-30 15:00:00+00:00,treino
+E1|2024-11-30|Stoke|Burnley,2024-11-30 15:00:00+00:00,treino
+E1|2024-11-30|Swansea|Portsmouth,2024-11-30 15:00:00+00:00,treino
+E1|2024-12-01|Derby|Sheffield Weds,2024-12-01 15:00:00+00:00,treino
+E1|2024-12-06|Burnley|Middlesbrough,2024-12-06 20:00:00+00:00,treino
+E1|2024-12-07|Leeds|Derby,2024-12-07 12:30:00+00:00,treino
+E1|2024-12-07|Sheffield Weds|Preston,2024-12-07 12:30:00+00:00,treino
+E1|2024-12-07|Sunderland|Stoke,2024-12-07 12:30:00+00:00,treino
+E1|2024-12-07|Hull|Blackburn,2024-12-07 15:00:00+00:00,treino
+E1|2024-12-07|Luton|Swansea,2024-12-07 15:00:00+00:00,treino
+E1|2024-12-07|Millwall|Coventry,2024-12-07 15:00:00+00:00,treino
+E1|2024-12-07|Portsmouth|Bristol City,2024-12-07 15:00:00+00:00,treino
+E1|2024-12-07|QPR|Norwich,2024-12-07 15:00:00+00:00,treino
+E1|2024-12-08|West Brom|Sheffield United,2024-12-08 15:00:00+00:00,treino
+E1|2024-12-10|Burnley|Derby,2024-12-10 19:45:00+00:00,treino
+E1|2024-12-10|Luton|Stoke,2024-12-10 19:45:00+00:00,treino
+E1|2024-12-10|Plymouth|Swansea,2024-12-10 19:45:00+00:00,treino
+E1|2024-12-10|Portsmouth|Norwich,2024-12-10 19:45:00+00:00,treino
+E1|2024-12-10|Sheffield Weds|Blackburn,2024-12-10 19:45:00+00:00,treino
+E1|2024-12-10|Sunderland|Bristol City,2024-12-10 19:45:00+00:00,treino
+E1|2024-12-10|Leeds|Middlesbrough,2024-12-10 20:00:00+00:00,treino
+E1|2024-12-11|Cardiff|Preston,2024-12-11 19:45:00+00:00,treino
+E1|2024-12-11|Hull|Watford,2024-12-11 19:45:00+00:00,treino
+E1|2024-12-11|Millwall|Sheffield United,2024-12-11 19:45:00+00:00,treino
+E1|2024-12-11|QPR|Oxford,2024-12-11 19:45:00+00:00,treino
+E1|2024-12-11|West Brom|Coventry,2024-12-11 20:00:00+00:00,treino
+E1|2024-12-13|Derby|Portsmouth,2024-12-13 20:00:00+00:00,treino
+E1|2024-12-14|Bristol City|QPR,2024-12-14 12:30:00+00:00,treino
+E1|2024-12-14|Coventry|Hull,2024-12-14 12:30:00+00:00,treino
+E1|2024-12-14|Preston|Leeds,2024-12-14 12:30:00+00:00,treino
+E1|2024-12-14|Blackburn|Luton,2024-12-14 15:00:00+00:00,treino
+E1|2024-12-14|Middlesbrough|Millwall,2024-12-14 15:00:00+00:00,treino
+E1|2024-12-14|Oxford|Sheffield Weds,2024-12-14 15:00:00+00:00,treino
+E1|2024-12-14|Sheffield United|Plymouth,2024-12-14 15:00:00+00:00,treino
+E1|2024-12-14|Stoke|Cardiff,2024-12-14 15:00:00+00:00,treino
+E1|2024-12-14|Swansea|Sunderland,2024-12-14 15:00:00+00:00,treino
+E1|2024-12-15|Watford|West Brom,2024-12-15 14:00:00+00:00,treino
+E1|2024-12-15|Norwich|Burnley,2024-12-15 15:00:00+00:00,treino
+E1|2024-12-20|Luton|Derby,2024-12-20 20:00:00+00:00,treino
+E1|2024-12-21|Hull|Swansea,2024-12-21 12:30:00+00:00,treino
+E1|2024-12-21|Portsmouth|Coventry,2024-12-21 12:30:00+00:00,treino
+E1|2024-12-21|Sheffield Weds|Stoke,2024-12-21 12:30:00+00:00,treino
+E1|2024-12-21|Burnley|Watford,2024-12-21 15:00:00+00:00,treino
+E1|2024-12-21|Cardiff|Sheffield United,2024-12-21 15:00:00+00:00,treino
+E1|2024-12-21|Leeds|Oxford,2024-12-21 15:00:00+00:00,treino
+E1|2024-12-21|Millwall|Blackburn,2024-12-21 15:00:00+00:00,treino
+E1|2024-12-21|Plymouth|Middlesbrough,2024-12-21 15:00:00+00:00,treino
+E1|2024-12-21|QPR|Preston,2024-12-21 15:00:00+00:00,treino
+E1|2024-12-21|Sunderland|Norwich,2024-12-21 15:00:00+00:00,treino
+E1|2024-12-22|West Brom|Bristol City,2024-12-22 15:00:00+00:00,treino
+E1|2024-12-26|Blackburn|Sunderland,2024-12-26 15:00:00+00:00,treino
+E1|2024-12-26|Bristol City|Luton,2024-12-26 15:00:00+00:00,treino
+E1|2024-12-26|Coventry|Plymouth,2024-12-26 15:00:00+00:00,treino
+E1|2024-12-26|Middlesbrough|Sheffield Weds,2024-12-26 15:00:00+00:00,treino
+E1|2024-12-26|Norwich|Millwall,2024-12-26 15:00:00+00:00,treino
+E1|2024-12-26|Oxford|Cardiff,2024-12-26 15:00:00+00:00,treino
+E1|2024-12-26|Preston|Hull,2024-12-26 15:00:00+00:00,treino
+E1|2024-12-26|Sheffield United|Burnley,2024-12-26 15:00:00+00:00,treino
+E1|2024-12-26|Swansea|QPR,2024-12-26 15:00:00+00:00,treino
+E1|2024-12-26|Watford|Portsmouth,2024-12-26 15:00:00+00:00,treino
+E1|2024-12-26|Derby|West Brom,2024-12-26 17:30:00+00:00,treino
+E1|2024-12-26|Stoke|Leeds,2024-12-26 20:00:00+00:00,treino
+E1|2024-12-29|Norwich|QPR,2024-12-29 12:30:00+00:00,treino
+E1|2024-12-29|Preston|Sheffield Weds,2024-12-29 12:30:00+00:00,treino
+E1|2024-12-29|Sheffield United|West Brom,2024-12-29 12:30:00+00:00,treino
+E1|2024-12-29|Blackburn|Hull,2024-12-29 15:00:00+00:00,treino
+E1|2024-12-29|Bristol City|Portsmouth,2024-12-29 15:00:00+00:00,treino
+E1|2024-12-29|Coventry|Millwall,2024-12-29 15:00:00+00:00,treino
+E1|2024-12-29|Oxford|Plymouth,2024-12-29 15:00:00+00:00,treino
+E1|2024-12-29|Stoke|Sunderland,2024-12-29 15:00:00+00:00,treino
+E1|2024-12-29|Swansea|Luton,2024-12-29 15:00:00+00:00,treino
+E1|2024-12-29|Watford|Cardiff,2024-12-29 15:00:00+00:00,treino
+E1|2024-12-29|Derby|Leeds,2024-12-29 17:45:00+00:00,treino
+E1|2024-12-29|Middlesbrough|Burnley,2024-12-29 20:00:00+00:00,treino
+E1|2025-01-01|Plymouth|Bristol City,2025-01-01 12:30:00+00:00,treino
+E1|2025-01-01|QPR|Watford,2025-01-01 12:30:00+00:00,treino
+E1|2025-01-01|Millwall|Oxford,2025-01-01 13:00:00+00:00,treino
+E1|2025-01-01|Burnley|Stoke,2025-01-01 15:00:00+00:00,treino
+E1|2025-01-01|Cardiff|Coventry,2025-01-01 15:00:00+00:00,treino
+E1|2025-01-01|Leeds|Blackburn,2025-01-01 15:00:00+00:00,treino
+E1|2025-01-01|Luton|Norwich,2025-01-01 15:00:00+00:00,treino
+E1|2025-01-01|Portsmouth|Swansea,2025-01-01 15:00:00+00:00,treino
+E1|2025-01-01|Sheffield Weds|Derby,2025-01-01 15:00:00+00:00,treino
+E1|2025-01-01|West Brom|Preston,2025-01-01 15:00:00+00:00,treino
+E1|2025-01-01|Hull|Middlesbrough,2025-01-01 17:30:00+00:00,treino
+E1|2025-01-01|Sunderland|Sheffield United,2025-01-01 20:00:00+00:00,treino
+E1|2025-01-04|Blackburn|Burnley,2025-01-04 12:30:00+00:00,treino
+E1|2025-01-04|Stoke|Plymouth,2025-01-04 12:30:00+00:00,treino
+E1|2025-01-04|Swansea|West Brom,2025-01-04 12:30:00+00:00,treino
+E1|2025-01-04|Bristol City|Derby,2025-01-04 15:00:00+00:00,treino
+E1|2025-01-04|Hull|Leeds,2025-01-04 15:00:00+00:00,treino
+E1|2025-01-04|Middlesbrough|Cardiff,2025-01-04 15:00:00+00:00,treino
+E1|2025-01-04|Norwich|Coventry,2025-01-04 15:00:00+00:00,treino
+E1|2025-01-04|Preston|Oxford,2025-01-04 15:00:00+00:00,treino
+E1|2025-01-04|Sheffield Weds|Millwall,2025-01-04 15:00:00+00:00,treino
+E1|2025-01-04|Watford|Sheffield United,2025-01-04 15:00:00+00:00,treino
+E1|2025-01-05|Sunderland|Portsmouth,2025-01-05 15:00:00+00:00,treino
+E1|2025-01-06|QPR|Luton,2025-01-06 20:00:00+00:00,treino
+E1|2025-01-14|Cardiff|Watford,2025-01-14 19:45:00+00:00,treino
+E1|2025-01-14|Plymouth|Oxford,2025-01-14 19:45:00+00:00,treino
+E1|2025-01-15|Blackburn|Portsmouth,2025-01-15 19:45:00+00:00,treino
+E1|2025-01-17|Burnley|Sunderland,2025-01-17 20:00:00+00:00,treino
+E1|2025-01-18|Cardiff|Swansea,2025-01-18 12:30:00+00:00,treino
+E1|2025-01-18|Millwall|Hull,2025-01-18 12:30:00+00:00,treino
+E1|2025-01-18|Plymouth|QPR,2025-01-18 12:30:00+00:00,treino
+E1|2025-01-18|Coventry|Bristol City,2025-01-18 15:00:00+00:00,treino
+E1|2025-01-18|Derby|Watford,2025-01-18 15:00:00+00:00,treino
+E1|2025-01-18|Luton|Preston,2025-01-18 15:00:00+00:00,treino
+E1|2025-01-18|Oxford|Blackburn,2025-01-18 15:00:00+00:00,treino
+E1|2025-01-18|Portsmouth|Middlesbrough,2025-01-18 15:00:00+00:00,treino
+E1|2025-01-18|Sheffield United|Norwich,2025-01-18 15:00:00+00:00,treino
+E1|2025-01-18|West Brom|Stoke,2025-01-18 15:00:00+00:00,treino
+E1|2025-01-19|Leeds|Sheffield Weds,2025-01-19 12:00:00+00:00,treino
+E1|2025-01-21|Blackburn|Coventry,2025-01-21 19:45:00+00:00,validacao
+E1|2025-01-21|Derby|Sunderland,2025-01-21 19:45:00+00:00,validacao
+E1|2025-01-21|Hull|QPR,2025-01-21 19:45:00+00:00,validacao
+E1|2025-01-21|Middlesbrough|West Brom,2025-01-21 19:45:00+00:00,validacao
+E1|2025-01-21|Oxford|Luton,2025-01-21 19:45:00+00:00,validacao
+E1|2025-01-21|Swansea|Sheffield United,2025-01-21 19:45:00+00:00,validacao
+E1|2025-01-21|Watford|Preston,2025-01-21 19:45:00+00:00,validacao
+E1|2025-01-21|Millwall|Cardiff,2025-01-21 20:00:00+00:00,validacao
+E1|2025-01-22|Leeds|Norwich,2025-01-22 19:45:00+00:00,validacao
+E1|2025-01-22|Portsmouth|Stoke,2025-01-22 19:45:00+00:00,validacao
+E1|2025-01-22|Sheffield Weds|Bristol City,2025-01-22 19:45:00+00:00,validacao
+E1|2025-01-22|Plymouth|Burnley,2025-01-22 20:00:00+00:00,validacao
+E1|2025-01-24|Sheffield United|Hull,2025-01-24 20:00:00+00:00,validacao
+E1|2025-01-25|Luton|Millwall,2025-01-25 12:30:00+00:00,validacao
+E1|2025-01-25|Norwich|Swansea,2025-01-25 12:30:00+00:00,validacao
+E1|2025-01-25|Stoke|Oxford,2025-01-25 12:30:00+00:00,validacao
+E1|2025-01-25|Bristol City|Blackburn,2025-01-25 15:00:00+00:00,validacao
+E1|2025-01-25|Cardiff|Derby,2025-01-25 15:00:00+00:00,validacao
+E1|2025-01-25|Coventry|Watford,2025-01-25 15:00:00+00:00,validacao
+E1|2025-01-25|Preston|Middlesbrough,2025-01-25 15:00:00+00:00,validacao
+E1|2025-01-25|QPR|Sheffield Weds,2025-01-25 15:00:00+00:00,validacao
+E1|2025-01-25|Sunderland|Plymouth,2025-01-25 15:00:00+00:00,validacao
+E1|2025-01-25|West Brom|Portsmouth,2025-01-25 15:00:00+00:00,validacao
+E1|2025-01-27|Burnley|Leeds,2025-01-27 20:00:00+00:00,validacao
+E1|2025-01-28|Portsmouth|Millwall,2025-01-28 19:45:00+00:00,validacao
+E1|2025-01-31|Blackburn|Preston,2025-01-31 20:00:00+00:00,validacao
+E1|2025-02-01|Oxford|Bristol City,2025-02-01 12:30:00+00:00,validacao
+E1|2025-02-01|Plymouth|West Brom,2025-02-01 12:30:00+00:00,validacao
+E1|2025-02-01|Watford|Norwich,2025-02-01 12:30:00+00:00,validacao
+E1|2025-02-01|Derby|Sheffield United,2025-02-01 15:00:00+00:00,validacao
+E1|2025-02-01|Hull|Stoke,2025-02-01 15:00:00+00:00,validacao
+E1|2025-02-01|Leeds|Cardiff,2025-02-01 15:00:00+00:00,validacao
+E1|2025-02-01|Millwall|QPR,2025-02-01 15:00:00+00:00,validacao
+E1|2025-02-01|Portsmouth|Burnley,2025-02-01 15:00:00+00:00,validacao
+E1|2025-02-01|Sheffield Weds|Luton,2025-02-01 15:00:00+00:00,validacao
+E1|2025-02-01|Swansea|Coventry,2025-02-01 15:00:00+00:00,validacao
+E1|2025-02-03|Middlesbrough|Sunderland,2025-02-03 20:00:00+00:00,validacao
+E1|2025-02-04|Burnley|Oxford,2025-02-04 19:45:00+00:00,validacao
+E1|2025-02-04|QPR|Blackburn,2025-02-04 19:45:00+00:00,validacao
+E1|2025-02-05|Coventry|Leeds,2025-02-05 19:45:00+00:00,validacao
+E1|2025-02-08|Sunderland|Watford,2025-02-08 12:30:00+00:00,validacao
+E1|2025-02-08|West Brom|Sheffield Weds,2025-02-08 12:30:00+00:00,validacao
+E1|2025-02-08|Norwich|Derby,2025-02-08 15:00:00+00:00,validacao
+E1|2025-02-08|Sheffield United|Portsmouth,2025-02-08 15:00:00+00:00,validacao
+E1|2025-02-09|Bristol City|Swansea,2025-02-09 12:00:00+00:00,validacao
+E1|2025-02-11|Coventry|QPR,2025-02-11 19:45:00+00:00,validacao
+E1|2025-02-11|Derby|Oxford,2025-02-11 19:45:00+00:00,validacao
+E1|2025-02-11|Portsmouth|Cardiff,2025-02-11 19:45:00+00:00,validacao
+E1|2025-02-11|Watford|Leeds,2025-02-11 19:45:00+00:00,validacao
+E1|2025-02-11|Norwich|Preston,2025-02-11 20:00:00+00:00,validacao
+E1|2025-02-12|Bristol City|Stoke,2025-02-12 19:45:00+00:00,validacao
+E1|2025-02-12|Burnley|Hull,2025-02-12 19:45:00+00:00,validacao
+E1|2025-02-12|Plymouth|Millwall,2025-02-12 19:45:00+00:00,validacao
+E1|2025-02-12|Sunderland|Luton,2025-02-12 19:45:00+00:00,validacao
+E1|2025-02-12|Swansea|Sheffield Weds,2025-02-12 19:45:00+00:00,validacao
+E1|2025-02-12|Sheffield United|Middlesbrough,2025-02-12 20:00:00+00:00,validacao
+E1|2025-02-12|West Brom|Blackburn,2025-02-12 20:00:00+00:00,validacao
+E1|2025-02-14|QPR|Derby,2025-02-14 20:00:00+00:00,validacao
+E1|2025-02-15|Cardiff|Bristol City,2025-02-15 12:30:00+00:00,validacao
+E1|2025-02-15|Oxford|Portsmouth,2025-02-15 12:30:00+00:00,validacao
+E1|2025-02-15|Preston|Burnley,2025-02-15 12:30:00+00:00,validacao
+E1|2025-02-15|Blackburn|Plymouth,2025-02-15 15:00:00+00:00,validacao
+E1|2025-02-15|Hull|Norwich,2025-02-15 15:00:00+00:00,validacao
+E1|2025-02-15|Luton|Sheffield United,2025-02-15 15:00:00+00:00,validacao
+E1|2025-02-15|Middlesbrough|Watford,2025-02-15 15:00:00+00:00,validacao
+E1|2025-02-15|Millwall|West Brom,2025-02-15 15:00:00+00:00,validacao
+E1|2025-02-15|Sheffield Weds|Coventry,2025-02-15 15:00:00+00:00,validacao
+E1|2025-02-15|Stoke|Swansea,2025-02-15 15:00:00+00:00,validacao
+E1|2025-02-17|Leeds|Sunderland,2025-02-17 20:00:00+00:00,validacao
+E1|2025-02-18|Preston|Millwall,2025-02-18 19:45:00+00:00,validacao
+E1|2025-02-19|Luton|Plymouth,2025-02-19 19:45:00+00:00,validacao
+E1|2025-02-21|Bristol City|Middlesbrough,2025-02-21 19:45:00+00:00,validacao
+E1|2025-02-21|Burnley|Sheffield Weds,2025-02-21 20:00:00+00:00,validacao
+E1|2025-02-22|Derby|Millwall,2025-02-22 12:30:00+00:00,validacao
+E1|2025-02-22|Plymouth|Cardiff,2025-02-22 12:30:00+00:00,validacao
+E1|2025-02-22|Sunderland|Hull,2025-02-22 12:30:00+00:00,validacao
+E1|2025-02-22|Coventry|Preston,2025-02-22 15:00:00+00:00,validacao
+E1|2025-02-22|Norwich|Stoke,2025-02-22 15:00:00+00:00,validacao
+E1|2025-02-22|Portsmouth|QPR,2025-02-22 15:00:00+00:00,validacao
+E1|2025-02-22|Swansea|Blackburn,2025-02-22 15:00:00+00:00,validacao
+E1|2025-02-22|West Brom|Oxford,2025-02-22 15:00:00+00:00,validacao
+E1|2025-02-23|Watford|Luton,2025-02-23 12:00:00+00:00,validacao
+E1|2025-02-24|Sheffield United|Leeds,2025-02-24 20:00:00+00:00,validacao
+E1|2025-02-25|Cardiff|Hull,2025-02-25 19:45:00+00:00,validacao
+E1|2025-02-25|Stoke|Middlesbrough,2025-02-25 19:45:00+00:00,validacao
+E1|2025-02-28|Sheffield Weds|Sunderland,2025-02-28 20:00:00+00:00,validacao
+E1|2025-03-01|Blackburn|Norwich,2025-03-01 12:30:00+00:00,validacao
+E1|2025-03-01|Leeds|West Brom,2025-03-01 12:30:00+00:00,validacao
+E1|2025-03-01|Oxford|Coventry,2025-03-01 12:30:00+00:00,validacao
+E1|2025-03-01|Luton|Portsmouth,2025-03-01 15:00:00+00:00,validacao
+E1|2025-03-01|Middlesbrough|Derby,2025-03-01 15:00:00+00:00,validacao
+E1|2025-03-01|QPR|Sheffield United,2025-03-01 15:00:00+00:00,validacao
+E1|2025-03-01|Stoke|Watford,2025-03-01 15:00:00+00:00,validacao
+E1|2025-03-04|Cardiff|Burnley,2025-03-04 19:45:00+00:00,validacao
+E1|2025-03-04|Hull|Plymouth,2025-03-04 19:45:00+00:00,validacao
+E1|2025-03-04|Millwall|Bristol City,2025-03-04 19:45:00+00:00,validacao
+E1|2025-03-04|Preston|Swansea,2025-03-04 19:45:00+00:00,validacao
+E1|2025-03-07|Norwich|Oxford,2025-03-07 20:00:00+00:00,validacao
+E1|2025-03-08|Coventry|Stoke,2025-03-08 12:30:00+00:00,validacao
+E1|2025-03-08|Watford|Millwall,2025-03-08 12:30:00+00:00,validacao
+E1|2025-03-08|Bristol City|Hull,2025-03-08 15:00:00+00:00,validacao
+E1|2025-03-08|Burnley|Luton,2025-03-08 15:00:00+00:00,validacao
+E1|2025-03-08|Derby|Blackburn,2025-03-08 15:00:00+00:00,validacao
+E1|2025-03-08|Plymouth|Sheffield Weds,2025-03-08 15:00:00+00:00,validacao
+E1|2025-03-08|Sheffield United|Preston,2025-03-08 15:00:00+00:00,validacao
+E1|2025-03-08|Sunderland|Cardiff,2025-03-08 15:00:00+00:00,validacao
+E1|2025-03-08|Swansea|Middlesbrough,2025-03-08 15:00:00+00:00,validacao
+E1|2025-03-08|West Brom|QPR,2025-03-08 15:00:00+00:00,validacao
+E1|2025-03-09|Portsmouth|Leeds,2025-03-09 12:00:00+00:00,validacao
+E1|2025-03-11|Burnley|West Brom,2025-03-11 19:45:00+00:00,teste
+E1|2025-03-11|Cardiff|Luton,2025-03-11 19:45:00+00:00,teste
+E1|2025-03-11|Derby|Coventry,2025-03-11 19:45:00+00:00,teste
+E1|2025-03-11|Middlesbrough|QPR,2025-03-11 19:45:00+00:00,teste
+E1|2025-03-11|Norwich|Sheffield Weds,2025-03-11 19:45:00+00:00,teste
+E1|2025-03-11|Sunderland|Preston,2025-03-11 19:45:00+00:00,teste
+E1|2025-03-11|Sheffield United|Bristol City,2025-03-11 20:00:00+00:00,teste
+E1|2025-03-12|Hull|Oxford,2025-03-12 19:45:00+00:00,teste
+E1|2025-03-12|Leeds|Millwall,2025-03-12 19:45:00+00:00,teste
+E1|2025-03-12|Portsmouth|Plymouth,2025-03-12 19:45:00+00:00,teste
+E1|2025-03-12|Watford|Swansea,2025-03-12 19:45:00+00:00,teste
+E1|2025-03-12|Stoke|Blackburn,2025-03-12 20:00:00+00:00,teste
+E1|2025-03-14|Bristol City|Norwich,2025-03-14 20:00:00+00:00,teste
+E1|2025-03-15|Millwall|Stoke,2025-03-15 12:30:00+00:00,teste
+E1|2025-03-15|QPR|Leeds,2025-03-15 12:30:00+00:00,teste
+E1|2025-03-15|Blackburn|Cardiff,2025-03-15 15:00:00+00:00,teste
+E1|2025-03-15|Coventry|Sunderland,2025-03-15 15:00:00+00:00,teste
+E1|2025-03-15|Luton|Middlesbrough,2025-03-15 15:00:00+00:00,teste
+E1|2025-03-15|Oxford|Watford,2025-03-15 15:00:00+00:00,teste
+E1|2025-03-15|Plymouth|Derby,2025-03-15 15:00:00+00:00,teste
+E1|2025-03-15|Preston|Portsmouth,2025-03-15 15:00:00+00:00,teste
+E1|2025-03-15|Swansea|Burnley,2025-03-15 15:00:00+00:00,teste
+E1|2025-03-15|West Brom|Hull,2025-03-15 15:00:00+00:00,teste
+E1|2025-03-16|Sheffield Weds|Sheffield United,2025-03-16 12:30:00+00:00,teste
+E1|2025-03-28|Sheffield United|Coventry,2025-03-28 20:00:00+00:00,teste
+E1|2025-03-29|Hull|Luton,2025-03-29 12:30:00+00:00,teste
+E1|2025-03-29|Watford|Plymouth,2025-03-29 12:30:00+00:00,teste
+E1|2025-03-29|Burnley|Bristol City,2025-03-29 15:00:00+00:00,teste
+E1|2025-03-29|Cardiff|Sheffield Weds,2025-03-29 15:00:00+00:00,teste
+E1|2025-03-29|Leeds|Swansea,2025-03-29 15:00:00+00:00,teste
+E1|2025-03-29|Middlesbrough|Oxford,2025-03-29 15:00:00+00:00,teste
+E1|2025-03-29|Norwich|West Brom,2025-03-29 15:00:00+00:00,teste
+E1|2025-03-29|Portsmouth|Blackburn,2025-03-29 15:00:00+00:00,teste
+E1|2025-03-29|Stoke|QPR,2025-03-29 15:00:00+00:00,teste
+E1|2025-03-29|Sunderland|Millwall,2025-03-29 15:00:00+00:00,teste
+E1|2025-04-02|Derby|Preston,2025-04-02 18:45:00+00:00,teste
+E1|2025-04-04|Blackburn|Middlesbrough,2025-04-04 19:00:00+00:00,teste
+E1|2025-04-05|Coventry|Burnley,2025-04-05 11:30:00+00:00,teste
+E1|2025-04-05|Luton|Leeds,2025-04-05 11:30:00+00:00,teste
+E1|2025-04-05|West Brom|Sunderland,2025-04-05 11:30:00+00:00,teste
+E1|2025-04-05|Bristol City|Watford,2025-04-05 14:00:00+00:00,teste
+E1|2025-04-05|Millwall|Portsmouth,2025-04-05 14:00:00+00:00,teste
+E1|2025-04-05|Oxford|Sheffield United,2025-04-05 14:00:00+00:00,teste
+E1|2025-04-05|Plymouth|Norwich,2025-04-05 14:00:00+00:00,teste
+E1|2025-04-05|Preston|Stoke,2025-04-05 14:00:00+00:00,teste
+E1|2025-04-05|QPR|Cardiff,2025-04-05 14:00:00+00:00,teste
+E1|2025-04-05|Sheffield Weds|Hull,2025-04-05 14:00:00+00:00,teste
+E1|2025-04-05|Swansea|Derby,2025-04-05 14:00:00+00:00,teste
+E1|2025-04-08|Blackburn|Sheffield Weds,2025-04-08 18:45:00+00:00,teste
+E1|2025-04-08|Bristol City|West Brom,2025-04-08 18:45:00+00:00,teste
+E1|2025-04-08|Derby|Burnley,2025-04-08 18:45:00+00:00,teste
+E1|2025-04-08|Norwich|Sunderland,2025-04-08 18:45:00+00:00,teste
+E1|2025-04-08|Preston|Cardiff,2025-04-08 18:45:00+00:00,teste
+E1|2025-04-08|Sheffield United|Millwall,2025-04-08 18:45:00+00:00,teste
+E1|2025-04-08|Stoke|Luton,2025-04-08 18:45:00+00:00,teste
+E1|2025-04-08|Watford|Hull,2025-04-08 18:45:00+00:00,teste
+E1|2025-04-08|Middlesbrough|Leeds,2025-04-08 19:00:00+00:00,teste
+E1|2025-04-09|Oxford|QPR,2025-04-09 18:45:00+00:00,teste
+E1|2025-04-09|Swansea|Plymouth,2025-04-09 18:45:00+00:00,teste
+E1|2025-04-09|Coventry|Portsmouth,2025-04-09 19:00:00+00:00,teste
+E1|2025-04-11|Burnley|Norwich,2025-04-11 19:00:00+00:00,teste
+E1|2025-04-12|Leeds|Preston,2025-04-12 11:30:00+00:00,teste
+E1|2025-04-12|Plymouth|Sheffield United,2025-04-12 11:30:00+00:00,teste
+E1|2025-04-12|Cardiff|Stoke,2025-04-12 14:00:00+00:00,teste
+E1|2025-04-12|Luton|Blackburn,2025-04-12 14:00:00+00:00,teste
+E1|2025-04-12|Millwall|Middlesbrough,2025-04-12 14:00:00+00:00,teste
+E1|2025-04-12|Portsmouth|Derby,2025-04-12 14:00:00+00:00,teste
+E1|2025-04-12|QPR|Bristol City,2025-04-12 14:00:00+00:00,teste
+E1|2025-04-12|Sheffield Weds|Oxford,2025-04-12 14:00:00+00:00,teste
+E1|2025-04-12|Sunderland|Swansea,2025-04-12 14:00:00+00:00,teste
+E1|2025-04-12|West Brom|Watford,2025-04-12 14:00:00+00:00,teste
+E1|2025-04-14|Hull|Coventry,2025-04-14 19:00:00+00:00,teste
+E1|2025-04-18|Derby|Luton,2025-04-18 11:30:00+00:00,teste
+E1|2025-04-18|Blackburn|Millwall,2025-04-18 14:00:00+00:00,teste
+E1|2025-04-18|Bristol City|Sunderland,2025-04-18 14:00:00+00:00,teste
+E1|2025-04-18|Coventry|West Brom,2025-04-18 14:00:00+00:00,teste
+E1|2025-04-18|Middlesbrough|Plymouth,2025-04-18 14:00:00+00:00,teste
+E1|2025-04-18|Norwich|Portsmouth,2025-04-18 14:00:00+00:00,teste
+E1|2025-04-18|Preston|QPR,2025-04-18 14:00:00+00:00,teste
+E1|2025-04-18|Stoke|Sheffield Weds,2025-04-18 14:00:00+00:00,teste
+E1|2025-04-18|Swansea|Hull,2025-04-18 14:00:00+00:00,teste
+E1|2025-04-18|Watford|Burnley,2025-04-18 14:00:00+00:00,teste
+E1|2025-04-18|Sheffield United|Cardiff,2025-04-18 16:30:00+00:00,teste
+E1|2025-04-18|Oxford|Leeds,2025-04-18 19:00:00+00:00,teste
+E1|2025-04-21|Cardiff|Oxford,2025-04-21 14:00:00+00:00,teste
+E1|2025-04-21|Hull|Preston,2025-04-21 14:00:00+00:00,teste
+E1|2025-04-21|Leeds|Stoke,2025-04-21 14:00:00+00:00,teste
+E1|2025-04-21|Luton|Bristol City,2025-04-21 14:00:00+00:00,teste
+E1|2025-04-21|Millwall|Norwich,2025-04-21 14:00:00+00:00,teste
+E1|2025-04-21|Plymouth|Coventry,2025-04-21 14:00:00+00:00,teste
+E1|2025-04-21|Portsmouth|Watford,2025-04-21 14:00:00+00:00,teste
+E1|2025-04-21|QPR|Swansea,2025-04-21 14:00:00+00:00,teste
+E1|2025-04-21|Sheffield Weds|Middlesbrough,2025-04-21 14:00:00+00:00,teste
+E1|2025-04-21|Sunderland|Blackburn,2025-04-21 14:00:00+00:00,teste
+E1|2025-04-21|West Brom|Derby,2025-04-21 14:00:00+00:00,teste
+E1|2025-04-21|Burnley|Sheffield United,2025-04-21 16:30:00+00:00,teste
+E1|2025-04-25|Stoke|Sheffield United,2025-04-25 19:00:00+00:00,teste
+E1|2025-04-26|Luton|Coventry,2025-04-26 11:30:00+00:00,teste
+E1|2025-04-26|QPR|Burnley,2025-04-26 11:30:00+00:00,teste
+E1|2025-04-26|Blackburn|Watford,2025-04-26 14:00:00+00:00,teste
+E1|2025-04-26|Cardiff|West Brom,2025-04-26 14:00:00+00:00,teste
+E1|2025-04-26|Hull|Derby,2025-04-26 14:00:00+00:00,teste
+E1|2025-04-26|Middlesbrough|Norwich,2025-04-26 14:00:00+00:00,teste
+E1|2025-04-26|Millwall|Swansea,2025-04-26 14:00:00+00:00,teste
+E1|2025-04-26|Oxford|Sunderland,2025-04-26 14:00:00+00:00,teste
+E1|2025-04-26|Preston|Plymouth,2025-04-26 14:00:00+00:00,teste
+E1|2025-04-26|Sheffield Weds|Portsmouth,2025-04-26 14:00:00+00:00,teste
+E1|2025-04-28|Leeds|Bristol City,2025-04-28 19:00:00+00:00,teste
+E1|2025-05-03|Bristol City|Preston,2025-05-03 11:30:00+00:00,teste
+E1|2025-05-03|Burnley|Millwall,2025-05-03 11:30:00+00:00,teste
+E1|2025-05-03|Coventry|Middlesbrough,2025-05-03 11:30:00+00:00,teste
+E1|2025-05-03|Derby|Stoke,2025-05-03 11:30:00+00:00,teste
+E1|2025-05-03|Norwich|Cardiff,2025-05-03 11:30:00+00:00,teste
+E1|2025-05-03|Plymouth|Leeds,2025-05-03 11:30:00+00:00,teste
+E1|2025-05-03|Portsmouth|Hull,2025-05-03 11:30:00+00:00,teste
+E1|2025-05-03|Sheffield United|Blackburn,2025-05-03 11:30:00+00:00,teste
+E1|2025-05-03|Sunderland|QPR,2025-05-03 11:30:00+00:00,teste
+E1|2025-05-03|Swansea|Oxford,2025-05-03 11:30:00+00:00,teste
+E1|2025-05-03|Watford|Sheffield Weds,2025-05-03 11:30:00+00:00,teste
+E1|2025-05-03|West Brom|Luton,2025-05-03 11:30:00+00:00,teste

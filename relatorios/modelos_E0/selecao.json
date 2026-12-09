@@ -1,0 +1,10 @@
+{
+  "competition": "E0",
+  "modelo": "poisson",
+  "criterio": "menor log loss na validação entre modelos esportivos",
+  "congelado_em": "2026-12-08T17:14:56.124552+00:00",
+  "fonte_treino": "645e072a972c829f8c874fef8a3d7c7b859bd1257f9caccaa9e464fb36d11d57",
+  "fonte_avaliacao": "d0c8ce4a96d886cf60cf101f570f4a3893844226f91c7bd769eb568c49edbfa4",
+  "partidas_treino": 213,
+  "rho": -0.12
+}

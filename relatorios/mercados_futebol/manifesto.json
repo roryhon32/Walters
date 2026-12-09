@@ -1,0 +1,44 @@
+{
+  "origem": "historico_observado",
+  "config": {
+    "seed": 271828,
+    "finance_edge": 0.03,
+    "train": "2324",
+    "valid": "2425",
+    "test": "2526"
+  },
+  "dados_sha256": {
+    "C:\\Codigos\\Test\\relatorios\\mercados_futebol\\fontes.json": "0cc55460d509a17a3affcc2bd43ecceb0058fe3c68a1b85cd401d5319afb1914"
+  },
+  "codigo_sha256": {
+    "__init__.py": "13034ef00948da98e23af623d6668f02e929a5e21cc144a11544aab67ee6074f",
+    "__main__.py": "9c65fb1d43977b4453913ea03df3ba8c49d867c30cbe7ad6c7fdf2a8d8d8d734",
+    "auditoria.py": "7cda9a12e29cab016572a4fa675b788d2c27465ace4723958a55d56072c6b1c0",
+    "banca.py": "8c473f1937248315403c72bcc8dfdef6b01baad768ad94da88d321284781c903",
+    "benchmark.py": "07bfbbbe8f74d1080bfa3e5518956d4fd9ebec5b9503c35cbcd8b4bbede11875",
+    "config.py": "d1227e95fc28affa149865ad16a3f201f38b678812b7300a257d34f55c3611a3",
+    "dados.py": "6fce6332891cc116fac80382df27a256b187a923f90d12f38c4030c4855bbc75",
+    "esportivo.py": "057a74fa5bfaaa1f061eae3fc8d2a05b12fb8f880ba2fc8c70a19e4557b07022",
+    "experimento.py": "f69168974ec633591226f89891bd46d251b056b2b7dc65689f523bdee58245c0",
+    "fluxo.py": "a1c9fd54651a6294af286e35eceadd09f22fd82a7be87b9e7d5d843f230e3797",
+    "forma.py": "24c7156480cc319db23474217843d91893341d74d3956e5af7e0c5f638868701",
+    "historico.py": "a19d88201cfd5e28df746462a40141235828bff886bf5c27684f0f5764b58e47",
+    "modelo.py": "2163acf2c0db57b290a13f400fbdb803ba6e6c37afffe551e2a635d4c7c43661",
+    "motores.py": "ecfd8fc82a96bc1b403925e80634aa979ce69d987bf663de8e21d466bd4600ff",
+    "painel.py": "941cd540fac6c8032b3f55d5a9ed8ced39de6363129d3119eefa9540473ab1cd",
+    "relatorios.py": "49c34f7814a2fe0a1ef6eb59bed69e8efd045cbfb46fb9b9d7073721c35cf095",
+    "replay.py": "c79d7d8693ad9824aede5b2198fdbb5c59ced1196199829f33f0a24f8a68ff8b",
+    "simulacao.py": "b8c3beaf95e63c89ad81b781cbb77eb0aa2ba8ca66084e1c6ddc3ad7bb0e66c1"
+  },
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "sistema": "Windows-11-10.0.26300-SP0",
+  "pacotes": {
+    "numpy": "2.3.2",
+    "pandas": "2.2.3",
+    "numba": "0.68.1",
+    "matplotlib": "3.10.3"
+  },
+  "congelado_em": "2026-12-08T18:01:52.356297+00:00",
+  "n_fd": 8634,
+  "n_sb": 102
+}

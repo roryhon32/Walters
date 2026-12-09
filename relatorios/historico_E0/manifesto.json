@@ -1,0 +1,121 @@
+{
+  "origem": "historico_observado",
+  "config": {
+    "sport": "futebol",
+    "competition": "E0",
+    "market": "1X2",
+    "period": "FT",
+    "line": "sem_linha",
+    "rules": "90min+acrescimos",
+    "seed": 271828,
+    "paths": 100000,
+    "horizons": [
+      100,
+      500,
+      1000
+    ],
+    "fractions_bp": [
+      100,
+      500,
+      1000,
+      1500,
+      2000
+    ],
+    "engines": [
+      "A",
+      "B",
+      "AB"
+    ],
+    "initial_cents": 10000,
+    "target_cents": 200000,
+    "floor_cents": 100,
+    "min_cents": 50,
+    "event_limit_bp": 3000,
+    "total_limit_bp": 4000,
+    "cost_bp": 0,
+    "anomaly": 0.04,
+    "edge": 0.015,
+    "max_age_minutes": 360,
+    "opportunities_per_bet": 8,
+    "book_size": 32768,
+    "persistent_pp": 1,
+    "refuse_base": 0.01,
+    "void_base": 0.005,
+    "reprice_base": 0.03,
+    "delay_base": 0.04,
+    "scenarios": [
+      [
+        "negativo",
+        -0.04,
+        0
+      ],
+      [
+        "neutro",
+        0,
+        0
+      ],
+      [
+        "positivo",
+        0.04,
+        0
+      ],
+      [
+        "viés_2pp",
+        0,
+        2
+      ],
+      [
+        "viés_5pp",
+        0,
+        5
+      ],
+      [
+        "viés_10pp",
+        0,
+        10
+      ]
+    ]
+  },
+  "dados_sha256": {
+    "dados\\E0_2425.csv": "d0c8ce4a96d886cf60cf101f570f4a3893844226f91c7bd769eb568c49edbfa4",
+    "dados\\fontes.json": "cee50550f1a50cf19db2a604abf2d8d2c103e2fd1fe09f50e5da85f7fe760a59",
+    "dados\\placares_E0.json": "645e072a972c829f8c874fef8a3d7c7b859bd1257f9caccaa9e464fb36d11d57"
+  },
+  "codigo_sha256": {
+    "__init__.py": "13034ef00948da98e23af623d6668f02e929a5e21cc144a11544aab67ee6074f",
+    "__main__.py": "3378d7acbfad31782dcff08f601a53729d25af943b38169bd910960d19075032",
+    "banca.py": "4e95810cf30fe83a701bd753d3fc38615777ed6d681608a08b5c43d78e17b2e0",
+    "config.py": "5cc24c4317732a5ef6df2e517711d56b0020ef0c51f955cf7cb8d9858c90ad29",
+    "dados.py": "134ec9afab15ad5654ed7208a638db2db29bc0902ad7fe7ddb25b75b5e627ad7",
+    "experimento.py": "83fabdf75cc6fcb68c6618d09029a1a27412b00189bbbac782cddecc2d614c9c",
+    "forma.py": "e6968518a29cb617bcc1565626705e83fab7b40006176794ef17136df8273169",
+    "historico.py": "a19d88201cfd5e28df746462a40141235828bff886bf5c27684f0f5764b58e47",
+    "modelo.py": "2163acf2c0db57b290a13f400fbdb803ba6e6c37afffe551e2a635d4c7c43661",
+    "motores.py": "ecfd8fc82a96bc1b403925e80634aa979ce69d987bf663de8e21d466bd4600ff",
+    "relatorios.py": "49c34f7814a2fe0a1ef6eb59bed69e8efd045cbfb46fb9b9d7073721c35cf095",
+    "replay.py": "aa809a37ec12b8a22b5dc98efdf24797e1752142662f75ce9add014d5fc5d22b",
+    "simulacao.py": "c8e0ec0b0935f173e4a734dd995385b13b5c78fb8cb494b863759a7a2e533720"
+  },
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "sistema": "Windows-11-10.0.26300-SP0",
+  "pacotes": {
+    "numpy": "2.3.2",
+    "pandas": "2.2.3",
+    "numba": "0.68.1",
+    "matplotlib": "3.10.3"
+  },
+  "fonte": {
+    "url": "https://football-data.co.uk/mmz4281/2425/E0.csv",
+    "collected_at": "2026-12-08T16:43:25.0635099Z",
+    "sha256": "d0c8ce4a96d886cf60cf101f570f4a3893844226f91c7bd769eb568c49edbfa4",
+    "origin": "historico_observado"
+  },
+  "divisao_avaliada": "validacao",
+  "contagens": {
+    "treino": 229,
+    "teste": 91,
+    "validacao": 60
+  },
+  "placares_treino": 213,
+  "modelo_mando_disponivel_em": "2025-01-18 19:26:27+00:00"
+}

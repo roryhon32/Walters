@@ -1,0 +1,5 @@
+# Preserve os bytes usados nos hashes dos dados, modelos, relatórios e código.
+dados/** -text
+relatorios/** -text
+pesquisa/** -text
+config/** -text

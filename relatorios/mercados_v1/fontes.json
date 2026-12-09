@@ -1,0 +1,1127 @@
+{
+  "fd\\2324\\E0.csv": {
+    "url": "https://football-data.co.uk/mmz4281/2324/E0.csv",
+    "sha256": "b2e057b0ed959f198b0f63d2391c01239f3608e6de5db68edab3f88e04d07ff3",
+    "collected_at": "2026-12-08T17:54:58.265408+00:00"
+  },
+  "fd\\2324\\E1.csv": {
+    "url": "https://football-data.co.uk/mmz4281/2324/E1.csv",
+    "sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3",
+    "collected_at": "2026-12-08T17:54:58.606964+00:00"
+  },
+  "fd\\2324\\E2.csv": {
+    "url": "https://football-data.co.uk/mmz4281/2324/E2.csv",
+    "sha256": "48e5c8d7f3fbb2a0d3ac956f066b129743789b34fe3db41dbcb31363c22fc303",
+    "collected_at": "2026-12-08T17:55:00.104074+00:00"
+  },
+  "fd\\2324\\EC.csv": {
+    "url": "https://football-data.co.uk/mmz4281/2324/EC.csv",
+    "sha256": "ed369da28084d1eb5a6906f9fd7c3e84364ea4de55734a393b9d9058f12021d0",
+    "collected_at": "2026-12-08T17:55:01.731066+00:00"
+  },
+  "fd\\2324\\I2.csv": {
+    "url": "https://football-data.co.uk/mmz4281/2324/I2.csv",
+    "sha256": "b51d65f34c5a7949af3ec030f2fa587f8145ced9bffa1e64291a228f1bdad80b",
+    "collected_at": "2026-12-08T17:55:03.046539+00:00"
+  },
+  "fd\\2324\\SP2.csv": {
+    "url": "https://football-data.co.uk/mmz4281/2324/SP2.csv",
+    "sha256": "e09c2d18bd41c1f735aba730d31d0db778c0b7086973ae979a52dd814f1d345a",
+    "collected_at": "2026-12-08T17:55:03.832787+00:00"
+  },
+  "fd\\2425\\E0.csv": {
+    "url": "https://football-data.co.uk/mmz4281/2425/E0.csv",
+    "sha256": "d0c8ce4a96d886cf60cf101f570f4a3893844226f91c7bd769eb568c49edbfa4",
+    "collected_at": "2026-12-08T17:54:58.397542+00:00"
+  },
+  "fd\\2425\\E1.csv": {
+    "url": "https://football-data.co.uk/mmz4281/2425/E1.csv",
+    "sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9",
+    "collected_at": "2026-12-08T17:54:59.934313+00:00"
+  },
+  "fd\\2425\\E2.csv": {
+    "url": "https://football-data.co.uk/mmz4281/2425/E2.csv",
+    "sha256": "d4c0ebde3806714fe01a43935409e803ca35118d746d635480eaf9574d561c49",
+    "collected_at": "2026-12-08T17:55:00.602665+00:00"
+  },
+  "fd\\2425\\EC.csv": {
+    "url": "https://football-data.co.uk/mmz4281/2425/EC.csv",
+    "sha256": "efe33452b62a1bc283145dacc5fe22d00f94fde475e263389865a4e45c24dd65",
+    "collected_at": "2026-12-08T17:55:01.966986+00:00"
+  },
+  "fd\\2425\\I2.csv": {
+    "url": "https://football-data.co.uk/mmz4281/2425/I2.csv",
+    "sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d",
+    "collected_at": "2026-12-08T17:55:04.013019+00:00"
+  },
+  "fd\\2425\\SP2.csv": {
+    "url": "https://football-data.co.uk/mmz4281/2425/SP2.csv",
+    "sha256": "60a8a03e5a477a10bcea5e31379df089d1927b6e388e333e115274dba78b79a3",
+    "collected_at": "2026-12-08T17:55:04.866693+00:00"
+  },
+  "fd\\2526\\E0.csv": {
+    "url": "https://football-data.co.uk/mmz4281/2526/E0.csv",
+    "sha256": "3e3a8352f9ada6789c508d6ca184424421fed56a30400904a4a327c583407e62",
+    "collected_at": "2026-12-08T17:54:58.538254+00:00"
+  },
+  "fd\\2526\\E1.csv": {
+    "url": "https://football-data.co.uk/mmz4281/2526/E1.csv",
+    "sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74",
+    "collected_at": "2026-12-08T17:55:00.268109+00:00"
+  },
+  "fd\\2526\\E2.csv": {
+    "url": "https://football-data.co.uk/mmz4281/2526/E2.csv",
+    "sha256": "4c96eff8a2f20c5e26015af8609c4f90478ff055f58ab6e137cc3445bf4c67ee",
+    "collected_at": "2026-12-08T17:55:01.589387+00:00"
+  },
+  "fd\\2526\\EC.csv": {
+    "url": "https://football-data.co.uk/mmz4281/2526/EC.csv",
+    "sha256": "2372229d616a57f9df3d9a401cd942df8e1909ba67017b3793c6aceaf0becf76",
+    "collected_at": "2026-12-08T17:55:02.316864+00:00"
+  },
+  "fd\\2526\\I2.csv": {
+    "url": "https://football-data.co.uk/mmz4281/2526/I2.csv",
+    "sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731",
+    "collected_at": "2026-12-08T17:55:03.483260+00:00"
+  },
+  "fd\\2526\\SP2.csv": {
+    "url": "https://football-data.co.uk/mmz4281/2526/SP2.csv",
+    "sha256": "4986060e5c1d55626aef24c4bbeaaea2278b27a0b7696927405705aaa57405de",
+    "collected_at": "2026-12-08T17:55:05.033436+00:00"
+  },
+  "sb\\2020.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/matches/55/43.json",
+    "sha256": "92ef22553a9fce41be2621c6b586b4c6989cad9388e71512fdcc235f986cfb33",
+    "collected_at": "2026-12-08T17:54:56.809389+00:00"
+  },
+  "sb\\2024.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/matches/55/282.json",
+    "sha256": "2cf6553c210ffda71d746ed9f9c44f7caf1842888f96edfc3d3ae246a227bf41",
+    "collected_at": "2026-12-08T17:54:56.339422+00:00"
+  },
+  "sb\\competitions.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/competitions.json",
+    "sha256": "fc383b1b1a2e72864de1b9a4ff5104dd08dd06eb624b79449f862ee963262c01",
+    "collected_at": "2026-12-08T17:54:55.871055+00:00"
+  },
+  "sb\\events\\3788741.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788741.json",
+    "sha256": "55bf6775b3b3ffbe8c83baf58e1a34f10eb1ec3d735f5ddad8ce0300ad7a81f9",
+    "collected_at": "2026-12-08T17:55:35.208018+00:00"
+  },
+  "sb\\events\\3788742.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788742.json",
+    "sha256": "0a06597cc1b682b273c7d2e7319197b508fbed36b437fa134246d5a5478466f4",
+    "collected_at": "2026-12-08T17:55:43.206163+00:00"
+  },
+  "sb\\events\\3788743.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788743.json",
+    "sha256": "eef6e5daa16540e327e3d22918a4fdbe2b1a057ba25d69a34a76ef7d1e066268",
+    "collected_at": "2026-12-08T17:55:44.688759+00:00"
+  },
+  "sb\\events\\3788744.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788744.json",
+    "sha256": "89c5f2b96fd883d995a76ea50a6c2bf8ac90fd1e8b284ae6a01f26d39264d6b8",
+    "collected_at": "2026-12-08T17:55:45.886328+00:00"
+  },
+  "sb\\events\\3788745.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788745.json",
+    "sha256": "449c3c9a94f7b646075b01ab68f5654104f68ef04d6ae1a3ca900f967efe80ad",
+    "collected_at": "2026-12-08T17:55:39.388448+00:00"
+  },
+  "sb\\events\\3788746.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788746.json",
+    "sha256": "a2a2257d9182400fca2fde34864a545c7da9707b92b80f2e3cd1722e015e317b",
+    "collected_at": "2026-12-08T17:55:40.089110+00:00"
+  },
+  "sb\\events\\3788747.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788747.json",
+    "sha256": "985ceb6d1a54d3230f42547944c1c9710e1fe6410e36aa497e43dd3f0746087a",
+    "collected_at": "2026-12-08T17:55:34.791635+00:00"
+  },
+  "sb\\events\\3788748.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788748.json",
+    "sha256": "1084f1cec2a03b4f7a2159392088180c68a72f1e77ed878ae53ce2df2941e68e",
+    "collected_at": "2026-12-08T17:55:44.906712+00:00"
+  },
+  "sb\\events\\3788749.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788749.json",
+    "sha256": "a39ecce2ffcd338f160ab677b1eb582940ea1ffe76a7f1acc1a2e89d2da1d9ec",
+    "collected_at": "2026-12-08T17:55:41.183931+00:00"
+  },
+  "sb\\events\\3788750.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788750.json",
+    "sha256": "37cf35dadce0f8e52cd164be2794b4868e47c1b89b8890d14da5550c8e44f999",
+    "collected_at": "2026-12-08T17:55:41.767594+00:00"
+  },
+  "sb\\events\\3788751.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788751.json",
+    "sha256": "342291e412daee4dadcd5818e474ff8f5fa572a5f8589983183a100c8441ce09",
+    "collected_at": "2026-12-08T17:55:42.189035+00:00"
+  },
+  "sb\\events\\3788752.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788752.json",
+    "sha256": "1163cf1773f00f36e40a6137b4996dcfeba81671d5f7db821f5b889c0ea31456",
+    "collected_at": "2026-12-08T17:55:42.691458+00:00"
+  },
+  "sb\\events\\3788753.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788753.json",
+    "sha256": "30ebfbe35d9b88f7c7e4849f88663dc94f9f9f0f330a35140405bd59bfae3ef0",
+    "collected_at": "2026-12-08T17:55:38.440905+00:00"
+  },
+  "sb\\events\\3788754.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788754.json",
+    "sha256": "0c2cfcdb366db63572fe5bea89628a0deafe97aa6b56ed42b4eee6390a85bdc6",
+    "collected_at": "2026-12-08T17:55:34.157546+00:00"
+  },
+  "sb\\events\\3788755.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788755.json",
+    "sha256": "fc13a166e5e80294b5b7cc8d28ca4e5cc806f6be8c94ccd9667cce2b5b4efee4",
+    "collected_at": "2026-12-08T17:55:33.342628+00:00"
+  },
+  "sb\\events\\3788756.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788756.json",
+    "sha256": "7313ef1d4c0023ecc4909e833a5a6db8b51079a62b563075d829693880f290fb",
+    "collected_at": "2026-12-08T17:55:40.795144+00:00"
+  },
+  "sb\\events\\3788757.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788757.json",
+    "sha256": "06daa7aba2158132a970bd03c5990024e3819b27108f184eeaf629b3f36eccd9",
+    "collected_at": "2026-12-08T17:55:38.963844+00:00"
+  },
+  "sb\\events\\3788758.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788758.json",
+    "sha256": "62853ab721a6612f90eef2618f4d3a4a1a8cbb684d12ce359cd75a7950de2e56",
+    "collected_at": "2026-12-08T17:55:24.773805+00:00"
+  },
+  "sb\\events\\3788759.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788759.json",
+    "sha256": "b59673ea0104cc797fd865dfc6cb3e2c46bcb7181139d415435d1ea41f70344a",
+    "collected_at": "2026-12-08T17:55:38.731048+00:00"
+  },
+  "sb\\events\\3788760.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788760.json",
+    "sha256": "c0c5836031ffff9b2fcd35353b9a67d1701d5fc1bda638faba698eea265f8314",
+    "collected_at": "2026-12-08T17:55:26.522505+00:00"
+  },
+  "sb\\events\\3788761.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788761.json",
+    "sha256": "2a5761578c5bcc86c6662cca4a96b2a225e2bfd9e0f440a0b4fcfc3432ffdd5a",
+    "collected_at": "2026-12-08T17:55:26.149220+00:00"
+  },
+  "sb\\events\\3788762.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788762.json",
+    "sha256": "4bea27bd8df15a94b22dc394cc1c7874da2b2990f34351e6285764a38eacac19",
+    "collected_at": "2026-12-08T17:55:34.343443+00:00"
+  },
+  "sb\\events\\3788763.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788763.json",
+    "sha256": "1009ab2c1feeccbe53bdb8695a5d45a1befa64bd0a17f69810f56c73e8059c0a",
+    "collected_at": "2026-12-08T17:55:30.969497+00:00"
+  },
+  "sb\\events\\3788764.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788764.json",
+    "sha256": "60944c3f0490794475595edef61c48da4286a82c95dacb2370ef95daf4e35f23",
+    "collected_at": "2026-12-08T17:55:32.893334+00:00"
+  },
+  "sb\\events\\3788765.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788765.json",
+    "sha256": "e085dbb624e7c37797aacda7d794a9c00f1b17e7f62f92619ff77cfc50400208",
+    "collected_at": "2026-12-08T17:55:25.713611+00:00"
+  },
+  "sb\\events\\3788766.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788766.json",
+    "sha256": "55931000c4e3977e178cf94a2415f66bc86e85b267cc5cf64308263edeb5a543",
+    "collected_at": "2026-12-08T17:55:33.831253+00:00"
+  },
+  "sb\\events\\3788767.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788767.json",
+    "sha256": "eead685a66f9e7236e1a4269cfd7dbc5fc907afd6545208de34890b2eaad1768",
+    "collected_at": "2026-12-08T17:55:37.833993+00:00"
+  },
+  "sb\\events\\3788768.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788768.json",
+    "sha256": "cf2392fb0ddb7bdc98c248b36484e5c50330b0906ecb42f00dc7756fc2337690",
+    "collected_at": "2026-12-08T17:55:37.647692+00:00"
+  },
+  "sb\\events\\3788769.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788769.json",
+    "sha256": "67850430730f2b8c50881ca12c372c10b140930f82c7e63e3a0d89a1aa2de18b",
+    "collected_at": "2026-12-08T17:55:32.039927+00:00"
+  },
+  "sb\\events\\3788770.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788770.json",
+    "sha256": "ceb6af2a03db2ae262643895a1d72d80662773611708ad8af8e612a487bf05d1",
+    "collected_at": "2026-12-08T17:55:35.733998+00:00"
+  },
+  "sb\\events\\3788771.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788771.json",
+    "sha256": "dde918b786d65208d1b66e7fb9fab3c6279f2c6b011b20e1099b51dc266592c3",
+    "collected_at": "2026-12-08T17:55:36.689425+00:00"
+  },
+  "sb\\events\\3788772.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788772.json",
+    "sha256": "8796c087a25b1a7c511dd0c2d8e45d379d5ddc8f3a4abbc0233e9d96a6393036",
+    "collected_at": "2026-12-08T17:55:37.241935+00:00"
+  },
+  "sb\\events\\3788773.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788773.json",
+    "sha256": "0ba0692c538b84c9b7ac41a6f65c7eeb4c9c8c7ab5d6781d931875b691ed10ac",
+    "collected_at": "2026-12-08T17:55:25.486850+00:00"
+  },
+  "sb\\events\\3788774.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788774.json",
+    "sha256": "27c88bef0aa19de3296a58cc3ef6bb1386ae86780e9c929c5a1e388a8707535d",
+    "collected_at": "2026-12-08T17:55:36.500049+00:00"
+  },
+  "sb\\events\\3788775.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788775.json",
+    "sha256": "ef595aae1eb3835edd1a12b24dfa0f35cf598763b58aa915c5a0068871c6c13e",
+    "collected_at": "2026-12-08T17:55:43.639827+00:00"
+  },
+  "sb\\events\\3788776.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3788776.json",
+    "sha256": "304a9b6c130f0dbd2d52e4b8cefe0651201f8e563687bd8dc3ce9014dadc5803",
+    "collected_at": "2026-12-08T17:55:44.131094+00:00"
+  },
+  "sb\\events\\3794685.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3794685.json",
+    "sha256": "0a2ca1ba8f303df33bfb17909ee35cbfa800f4298c3cc17d10d128e29fa6c704",
+    "collected_at": "2026-12-08T17:55:28.101952+00:00"
+  },
+  "sb\\events\\3794686.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3794686.json",
+    "sha256": "e2761221e1bd1a87f4951a73a122f99a8d15668cadb7c742ec3863861f13a5f2",
+    "collected_at": "2026-12-08T17:55:30.186067+00:00"
+  },
+  "sb\\events\\3794687.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3794687.json",
+    "sha256": "635ee5e280028af91037505ac5a4e97905208b62db8095ed571eafd70884cc47",
+    "collected_at": "2026-12-08T17:55:27.035360+00:00"
+  },
+  "sb\\events\\3794688.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3794688.json",
+    "sha256": "adda714db2c06a52a3f861e3112d50e9b1d72c428e891f4bd68fdc0ebe3dadde",
+    "collected_at": "2026-12-08T17:55:36.216539+00:00"
+  },
+  "sb\\events\\3794689.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3794689.json",
+    "sha256": "65463236e0133c90623c16cefdd62f3711ed36d7630c0359b94c35c630d6a9a6",
+    "collected_at": "2026-12-08T17:55:28.690036+00:00"
+  },
+  "sb\\events\\3794690.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3794690.json",
+    "sha256": "fdc168b776a6c31d8197029a4e2ecb7cda2ed0f9e1ecef4ececddaa99baf41f2",
+    "collected_at": "2026-12-08T17:55:27.837413+00:00"
+  },
+  "sb\\events\\3794691.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3794691.json",
+    "sha256": "b449ff4e1c4e55745035966cb8285b4e20ba67983063c4d886c7a8d0595b9df3",
+    "collected_at": "2026-12-08T17:55:40.506375+00:00"
+  },
+  "sb\\events\\3794692.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3794692.json",
+    "sha256": "ff9eddd6530d54b3e10f193214be222c6f3d39227f5e911a5d94b8d6b04cf1c1",
+    "collected_at": "2026-12-08T17:55:28.237642+00:00"
+  },
+  "sb\\events\\3795107.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3795107.json",
+    "sha256": "ad70afe43e2e1aa14afc6bf8ba921cc46cf2418317223d0bc197a51c84e8d385",
+    "collected_at": "2026-12-08T17:55:29.090088+00:00"
+  },
+  "sb\\events\\3795108.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3795108.json",
+    "sha256": "4970a2aa77f2ba096f62a37371fb372aea474b39c108903d6648aa047d6e127a",
+    "collected_at": "2026-12-08T17:55:26.783306+00:00"
+  },
+  "sb\\events\\3795109.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3795109.json",
+    "sha256": "169581347d956dd3a5ee1d3b504c672f5fa624359c3caa58857eb9674359335c",
+    "collected_at": "2026-12-08T17:55:35.331105+00:00"
+  },
+  "sb\\events\\3795187.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3795187.json",
+    "sha256": "c612fa95ce1d8c5acffc015779d5aad73194f1055b15176e50dcefdbd36bf86b",
+    "collected_at": "2026-12-08T17:55:29.925656+00:00"
+  },
+  "sb\\events\\3795220.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3795220.json",
+    "sha256": "c5642cfdfd4c6ca71172ac113cd2634bed0d0a54f7056dca3448aafea7f10143",
+    "collected_at": "2026-12-08T17:55:30.513679+00:00"
+  },
+  "sb\\events\\3795221.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3795221.json",
+    "sha256": "408265901f64b792cb018f55a1c200cbd0bf3288b8cb0372e392ff735b05a47a",
+    "collected_at": "2026-12-08T17:55:39.859413+00:00"
+  },
+  "sb\\events\\3795506.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3795506.json",
+    "sha256": "10ac69fc82b5814b6400cf7473ad25d8314c4502213a619ef94c4b9e619fcda5",
+    "collected_at": "2026-12-08T17:55:32.425035+00:00"
+  },
+  "sb\\events\\3930158.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930158.json",
+    "sha256": "681732ba8fd649d0a8b91f8bda49ea16c761c262283e02174b5e135dbf6b2d0f",
+    "collected_at": "2026-12-08T17:55:24.512830+00:00"
+  },
+  "sb\\events\\3930159.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930159.json",
+    "sha256": "a4f8cdf191b4a8d1084ec5d2ee5181d896a2f8059da4b72f74208c0f3fd89b8e",
+    "collected_at": "2026-12-08T17:55:05.336236+00:00"
+  },
+  "sb\\events\\3930160.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930160.json",
+    "sha256": "98b09f32a619ad765b3196472472bf817d29a5aed9314f46d417f547266c224d",
+    "collected_at": "2026-12-08T17:55:06.690901+00:00"
+  },
+  "sb\\events\\3930161.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930161.json",
+    "sha256": "e4547f30c138be43b2ea10c2ba34924c8bc185811e42dc8ae0eeb7d91bded88e",
+    "collected_at": "2026-12-08T17:55:23.414363+00:00"
+  },
+  "sb\\events\\3930162.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930162.json",
+    "sha256": "9d36b8f43dc66065a2680622f10c69b9596129a0cad25790e6ba9b65227d0803",
+    "collected_at": "2026-12-08T17:55:12.675552+00:00"
+  },
+  "sb\\events\\3930163.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930163.json",
+    "sha256": "c7a909daaae3b2fb5c45f67fb0553f76df6c03157f95b9fcc305695fa8b13d5f",
+    "collected_at": "2026-12-08T17:55:05.783873+00:00"
+  },
+  "sb\\events\\3930164.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930164.json",
+    "sha256": "40cc89e59c88ab0f1522138914b0e421394dd9e8e6e5d280e608c959191a76f8",
+    "collected_at": "2026-12-08T17:55:23.057065+00:00"
+  },
+  "sb\\events\\3930165.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930165.json",
+    "sha256": "7cddf39e17c314c9e97d37c754ddb423ccb9732fde9f5b51e0dab72b4b23f8b3",
+    "collected_at": "2026-12-08T17:55:22.705448+00:00"
+  },
+  "sb\\events\\3930166.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930166.json",
+    "sha256": "4bf0f9ac7eacc96e3e9cb47699fc20bf2186e9c075685942968486998fb33699",
+    "collected_at": "2026-12-08T17:55:04.723957+00:00"
+  },
+  "sb\\events\\3930167.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930167.json",
+    "sha256": "eca98ddace5f5d1740d0c02a1a78f45d60634973ea65d7ef6239111cae9c2008",
+    "collected_at": "2026-12-08T17:55:22.113391+00:00"
+  },
+  "sb\\events\\3930168.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930168.json",
+    "sha256": "809cbceb5582c2b62b53f3f4f09974daaa45b12d8c7ed0f207601e8f4cd9b94e",
+    "collected_at": "2026-12-08T17:55:22.514361+00:00"
+  },
+  "sb\\events\\3930169.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930169.json",
+    "sha256": "a615db20d29499ff3c7126c6c6f7885fe61093249d5d042344ea529d9ab499c2",
+    "collected_at": "2026-12-08T17:55:13.028722+00:00"
+  },
+  "sb\\events\\3930170.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930170.json",
+    "sha256": "fb3c4fefcb5a2aed522d0e49e180eacb68d702564b53b0b90186b16530249a97",
+    "collected_at": "2026-12-08T17:55:07.395268+00:00"
+  },
+  "sb\\events\\3930171.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930171.json",
+    "sha256": "bc47ed1cae835cd8730258f19fb46235dc151be97c1fe47c13cf09790687c337",
+    "collected_at": "2026-12-08T17:55:15.503671+00:00"
+  },
+  "sb\\events\\3930172.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930172.json",
+    "sha256": "55e75bf3a41f0a593c1e9862df8be49e76ab4e911cab6d22d8b27dbb9f0971be",
+    "collected_at": "2026-12-08T17:55:21.774881+00:00"
+  },
+  "sb\\events\\3930173.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930173.json",
+    "sha256": "4c89cec6578d1436070e0e49ea80b042f93e7ef60695fe374110dff93b65fa06",
+    "collected_at": "2026-12-08T17:55:21.509463+00:00"
+  },
+  "sb\\events\\3930174.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930174.json",
+    "sha256": "fd8fee435510df9803937059c28d37a88b3d5adb8510f5f4a4e919a89ec715a5",
+    "collected_at": "2026-12-08T17:55:11.933555+00:00"
+  },
+  "sb\\events\\3930175.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930175.json",
+    "sha256": "d891d0f7f6cdae44d93efee9342d60e8311b0be4baadf2aea972b04c4bb75295",
+    "collected_at": "2026-12-08T17:55:23.974910+00:00"
+  },
+  "sb\\events\\3930176.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930176.json",
+    "sha256": "6d35871ffe8be9e3a332631d24437aaa80c1a72496de05ac1f79667f7ff6d9fb",
+    "collected_at": "2026-12-08T17:55:13.033634+00:00"
+  },
+  "sb\\events\\3930177.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930177.json",
+    "sha256": "1df1fd9991ef3ef43fe569e98f3de274d18e10fabe65cf18a168184dd7a9b0a5",
+    "collected_at": "2026-12-08T17:55:20.728442+00:00"
+  },
+  "sb\\events\\3930178.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930178.json",
+    "sha256": "b6f7d8dc8e6b3d05f90b4a79a02f0b9689c8550726ae4ae0307208562b8fb3a2",
+    "collected_at": "2026-12-08T17:55:06.475634+00:00"
+  },
+  "sb\\events\\3930179.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930179.json",
+    "sha256": "e494153bf0254ca40b5b6af7348747429d2823abe9d2b38778b46de0198164e2",
+    "collected_at": "2026-12-08T17:55:19.484329+00:00"
+  },
+  "sb\\events\\3930180.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930180.json",
+    "sha256": "ab77fca96a6e019eddb98db516a8dc2a0a14af16d072ed7529e2555d5083e5fe",
+    "collected_at": "2026-12-08T17:55:15.090659+00:00"
+  },
+  "sb\\events\\3930181.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930181.json",
+    "sha256": "ac1ea663e25ba7913058acc4b5aab3012052a61ee4f70d69e3a191b6cd6f3844",
+    "collected_at": "2026-12-08T17:55:06.252686+00:00"
+  },
+  "sb\\events\\3930182.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930182.json",
+    "sha256": "49f824b3fd515dbcc85af532ac0fadef7de65648be2bfd641720f1f3b84c8a8a",
+    "collected_at": "2026-12-08T17:55:20.631632+00:00"
+  },
+  "sb\\events\\3930183.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930183.json",
+    "sha256": "0d6d1311ca53d569a14fdb07d4b70503bb0bbf4e6ff0453391d907e7d0787c9d",
+    "collected_at": "2026-12-08T17:55:23.844973+00:00"
+  },
+  "sb\\events\\3930184.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930184.json",
+    "sha256": "f86879d1503117bf9cadfec8c3ca08bac428a1d7a5d3be961787e85bfa0f05cf",
+    "collected_at": "2026-12-08T17:55:16.567948+00:00"
+  },
+  "sb\\events\\3938637.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3938637.json",
+    "sha256": "20b63b0461200bc9d0a83b1444405cf7b31cb8e8eadaf5b6e5f9ae1529cf92c3",
+    "collected_at": "2026-12-08T17:55:10.169530+00:00"
+  },
+  "sb\\events\\3938638.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3938638.json",
+    "sha256": "96d8740822ad2294d77a18b7bafeafdf058fc0a070afac0d929ebb83bc78849e",
+    "collected_at": "2026-12-08T17:55:09.229827+00:00"
+  },
+  "sb\\events\\3938639.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3938639.json",
+    "sha256": "e3f66223bf647ce990fb64456f89c10db995f15675dc72e8c49c9ad9309bce83",
+    "collected_at": "2026-12-08T17:55:09.045988+00:00"
+  },
+  "sb\\events\\3938640.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3938640.json",
+    "sha256": "0ca02fbd00b4e999e4ccac728cfc15aadffb8a731d1936e6737398b6009a64e4",
+    "collected_at": "2026-12-08T17:55:10.194268+00:00"
+  },
+  "sb\\events\\3938641.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3938641.json",
+    "sha256": "8a1d37c00c837fd68f24e52b4912bf8ddf6f007f2fa46ae3a4e06d6856203558",
+    "collected_at": "2026-12-08T17:55:07.866934+00:00"
+  },
+  "sb\\events\\3938642.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3938642.json",
+    "sha256": "41b6f66b5f5b18c4c2ab001d1c6656bb5fe1dba052b1c78ac1c97b7979a80d64",
+    "collected_at": "2026-12-08T17:55:08.314727+00:00"
+  },
+  "sb\\events\\3938643.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3938643.json",
+    "sha256": "6511c726febb70ba1f26098a477606812c7cdee52ee33fa3e8a840cf4c2be6d1",
+    "collected_at": "2026-12-08T17:55:10.679875+00:00"
+  },
+  "sb\\events\\3938644.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3938644.json",
+    "sha256": "550bf8c00253c494d0eb6c0a419a7a3bbc00dff645f14ef1d64ecfecc68c9c78",
+    "collected_at": "2026-12-08T17:55:10.913235+00:00"
+  },
+  "sb\\events\\3938645.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3938645.json",
+    "sha256": "adb73158db479fa07378ed6d11521fde1f83857d976dfff7940c8e53f8134527",
+    "collected_at": "2026-12-08T17:55:16.340279+00:00"
+  },
+  "sb\\events\\3940878.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3940878.json",
+    "sha256": "b40363d2dda4a8684d042b73e7c7cc422247f07e6c40327adf88c3f9d9ec1d6e",
+    "collected_at": "2026-12-08T17:55:20.435406+00:00"
+  },
+  "sb\\events\\3940983.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3940983.json",
+    "sha256": "18aab40d403e46fb12277f6b70cb10080b27cd1f3abb72d22064d4c0ae675191",
+    "collected_at": "2026-12-08T17:55:19.751294+00:00"
+  },
+  "sb\\events\\3941017.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3941017.json",
+    "sha256": "c2e36874f30f1dbd61a3d3639ba240ff1ccfe2bff131b023aa1690cbbee8287c",
+    "collected_at": "2026-12-08T17:55:18.772959+00:00"
+  },
+  "sb\\events\\3941018.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3941018.json",
+    "sha256": "b886d712bb0345e56f6a326b8772f68f8159a9adc9a6430d1e84ea7b150f5746",
+    "collected_at": "2026-12-08T17:55:18.737182+00:00"
+  },
+  "sb\\events\\3941019.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3941019.json",
+    "sha256": "b12cf8e9fcacd32918b497e847d5413ff05b2897605c65e80409772751cda14c",
+    "collected_at": "2026-12-08T17:55:11.387512+00:00"
+  },
+  "sb\\events\\3941020.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3941020.json",
+    "sha256": "76645aa4c14e0180788bc34029453aa3cfded14c672645a0fd72272091e35975",
+    "collected_at": "2026-12-08T17:55:17.750558+00:00"
+  },
+  "sb\\events\\3941021.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3941021.json",
+    "sha256": "e33ec38043ba21daf3153af0f0f9077c889cdec492f37886cf5b351a956fbd4b",
+    "collected_at": "2026-12-08T17:55:17.403861+00:00"
+  },
+  "sb\\events\\3941022.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3941022.json",
+    "sha256": "3ee7f0c7ae01e62c7477f95e73fbfeeeee8ac08bad5fc8df80fbf122001ce7d4",
+    "collected_at": "2026-12-08T17:55:17.250464+00:00"
+  },
+  "sb\\events\\3942226.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3942226.json",
+    "sha256": "e1a9cc663a2827f1ab313de5860d58199dbd5438b00bed835724a6bc580d5b7f",
+    "collected_at": "2026-12-08T17:55:16.353437+00:00"
+  },
+  "sb\\events\\3942227.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3942227.json",
+    "sha256": "ec673756ce5b4da52431409a51379a6274d6dfa6e2fb2132c9df05a320afec1b",
+    "collected_at": "2026-12-08T17:55:11.612274+00:00"
+  },
+  "sb\\events\\3942349.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3942349.json",
+    "sha256": "e0c5b0e88bd4b1c28ddc1c2e88fc220118a767dfe25328b5a8a8afdd887eb089",
+    "collected_at": "2026-12-08T17:55:15.328217+00:00"
+  },
+  "sb\\events\\3942382.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3942382.json",
+    "sha256": "0cc26e82500533f93543e5892d1f1888dd8d2e9ea926f2d86416ead4fe37210b",
+    "collected_at": "2026-12-08T17:55:14.472469+00:00"
+  },
+  "sb\\events\\3942752.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3942752.json",
+    "sha256": "41b945d5763487de4f677952f92302fe984da0a35f7f68a64aa97232d83923f5",
+    "collected_at": "2026-12-08T17:55:14.135041+00:00"
+  },
+  "sb\\events\\3942819.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3942819.json",
+    "sha256": "cef729221086d6b09b7bc4ae7e5779e68114803628745b2d436b2b370101fe85",
+    "collected_at": "2026-12-08T17:55:13.578333+00:00"
+  },
+  "sb\\events\\3943043.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3943043.json",
+    "sha256": "15984042c1498d570a2d6976c7789e47ca0eae4f5a4cc85a4ac1306a4a932984",
+    "collected_at": "2026-12-08T17:55:13.976340+00:00"
+  },
+  "sb\\lineups\\3788741.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788741.json",
+    "sha256": "9e15e820fce9ffff17c43ce99e22eeb88d8c39655b23097b8d097ec9c51b059b",
+    "collected_at": "2026-12-08T17:55:34.651516+00:00"
+  },
+  "sb\\lineups\\3788742.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788742.json",
+    "sha256": "0ce41c9b54ad492b6c4869180befe0a74475ff7debabf33ab9b52c9c81367093",
+    "collected_at": "2026-12-08T17:55:42.862386+00:00"
+  },
+  "sb\\lineups\\3788743.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788743.json",
+    "sha256": "3ea6072ff3b636dde30612d2bb8ddf4c61526734990828e4e2c272d53c3b424f",
+    "collected_at": "2026-12-08T17:55:44.053592+00:00"
+  },
+  "sb\\lineups\\3788744.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788744.json",
+    "sha256": "7817734346e4ccf82e114d4832143884b9139214c02b75bd168aed5208ac03bf",
+    "collected_at": "2026-12-08T17:55:44.525910+00:00"
+  },
+  "sb\\lineups\\3788745.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788745.json",
+    "sha256": "f846a04a7c0a2b8157f77754d30081afaf0a60e02b0da8ec3358a2c1457ea391",
+    "collected_at": "2026-12-08T17:55:39.031421+00:00"
+  },
+  "sb\\lineups\\3788746.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788746.json",
+    "sha256": "b5689433afabff419da59378ea17cc37fae132e90f775c811b0b13b71eb7c871",
+    "collected_at": "2026-12-08T17:55:39.829963+00:00"
+  },
+  "sb\\lineups\\3788747.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788747.json",
+    "sha256": "0e9682c539abfd576ce5fb05f7b3295db0349f6b792961facd86302b7b39c43f",
+    "collected_at": "2026-12-08T17:55:34.215130+00:00"
+  },
+  "sb\\lineups\\3788748.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788748.json",
+    "sha256": "edb34e66d9d40df0c6df84f25d57c08de6b06704812791a179a0dff7ed0e80b2",
+    "collected_at": "2026-12-08T17:55:41.581023+00:00"
+  },
+  "sb\\lineups\\3788749.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788749.json",
+    "sha256": "364d227b90214df5867db97dff27f126bfe4ba3261c86ea1fc40d52f66406df2",
+    "collected_at": "2026-12-08T17:55:40.891042+00:00"
+  },
+  "sb\\lineups\\3788750.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788750.json",
+    "sha256": "768e8fa8860baf1f23957252637ed5c3c6590abddf6655fa0fccb78d05d1565c",
+    "collected_at": "2026-12-08T17:55:41.199299+00:00"
+  },
+  "sb\\lineups\\3788751.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788751.json",
+    "sha256": "594647a65fef7b4925ca8107f3ee66ce67bdbaf2520d4f19eb9237695ed4fce4",
+    "collected_at": "2026-12-08T17:55:42.016231+00:00"
+  },
+  "sb\\lineups\\3788752.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788752.json",
+    "sha256": "61e0ba60ef5043e68412bfa4d073690eed9df7ef0c17a16bf90031f19d2ada03",
+    "collected_at": "2026-12-08T17:55:42.437762+00:00"
+  },
+  "sb\\lineups\\3788753.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788753.json",
+    "sha256": "bd46da19691a35b2b4f74cef6f0b0d80c4ff464fa8100b5f76a79647f542e7a5",
+    "collected_at": "2026-12-08T17:55:37.952987+00:00"
+  },
+  "sb\\lineups\\3788754.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788754.json",
+    "sha256": "9f81577a6a009ede4d50b8a991a26274d17d65fa4a9f53f85e87358a2622a381",
+    "collected_at": "2026-12-08T17:55:33.320013+00:00"
+  },
+  "sb\\lineups\\3788755.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788755.json",
+    "sha256": "1ea9089e03d00ad6c893d28db694cb44126919dc82977ac205816cfeaa733b60",
+    "collected_at": "2026-12-08T17:55:32.863899+00:00"
+  },
+  "sb\\lineups\\3788756.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788756.json",
+    "sha256": "91c2c4dab9bf87200634b3499055500a4149658a1d0e4120fc03c1b88e29fdd5",
+    "collected_at": "2026-12-08T17:55:40.507938+00:00"
+  },
+  "sb\\lineups\\3788757.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788757.json",
+    "sha256": "22bab3cc062587e12b24ffcc55e654d3645dcdb70ffebadf81f16cbf97bfc88a",
+    "collected_at": "2026-12-08T17:55:38.618340+00:00"
+  },
+  "sb\\lineups\\3788758.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788758.json",
+    "sha256": "c1613aa86b3f43d33a153746e458fe754bd686fd7b9e8f598360eb50d45a1b70",
+    "collected_at": "2026-12-08T17:55:24.372241+00:00"
+  },
+  "sb\\lineups\\3788759.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788759.json",
+    "sha256": "ff08e25ad927b898e9cdb387319b8adfc7d7ab60240d75b1f85dde9dc8ae521a",
+    "collected_at": "2026-12-08T17:55:38.223078+00:00"
+  },
+  "sb\\lineups\\3788760.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788760.json",
+    "sha256": "99f4c59f26f36abdde8bb38d33d695a25e88105a99a6e6bb52bc98a2cf3d7eb8",
+    "collected_at": "2026-12-08T17:55:26.020066+00:00"
+  },
+  "sb\\lineups\\3788761.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788761.json",
+    "sha256": "38f5108960f1d0a73e985d81e5414a896b0fb0639d5f30b6103dc4e58151f42b",
+    "collected_at": "2026-12-08T17:55:25.568789+00:00"
+  },
+  "sb\\lineups\\3788762.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788762.json",
+    "sha256": "9dfe029a37e2e5f2358148bda89257b41926b65449aa4eddab252cfefea267f1",
+    "collected_at": "2026-12-08T17:55:33.732014+00:00"
+  },
+  "sb\\lineups\\3788763.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788763.json",
+    "sha256": "ae294b79464d64f7d707a3358a87d1153f0f6685e1eba0afeab657e2c63d5fa4",
+    "collected_at": "2026-12-08T17:55:30.579832+00:00"
+  },
+  "sb\\lineups\\3788764.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788764.json",
+    "sha256": "63815d85a6c603590fae4fd48e73f0c6261cb89286bb6cefb1d9872713fbe6d1",
+    "collected_at": "2026-12-08T17:55:32.462857+00:00"
+  },
+  "sb\\lineups\\3788765.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788765.json",
+    "sha256": "9ce4d4f042d99410e2f1be41882076e48130f3a59b01119c22b2ba859c43d1e2",
+    "collected_at": "2026-12-08T17:55:25.170725+00:00"
+  },
+  "sb\\lineups\\3788766.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788766.json",
+    "sha256": "a2c850af0a5cac921c11158928ee6bd1ae9e9848176c1e58fa18eb0afbda3d25",
+    "collected_at": "2026-12-08T17:55:31.809261+00:00"
+  },
+  "sb\\lineups\\3788767.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788767.json",
+    "sha256": "2fb7901caee9f725d12ae7270d1360dcadc48f0dfcb1139ff6bcd1a4592dc11d",
+    "collected_at": "2026-12-08T17:55:37.517410+00:00"
+  },
+  "sb\\lineups\\3788768.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788768.json",
+    "sha256": "f628f72ec65936fd3b2f81e5cd2d141394613420f633b0fc5d4b36727b947b80",
+    "collected_at": "2026-12-08T17:55:37.098087+00:00"
+  },
+  "sb\\lineups\\3788769.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788769.json",
+    "sha256": "c58c220eae93b78475abbd82b9b75edcdc83709b808f31b98f909a7a1b2c56fd",
+    "collected_at": "2026-12-08T17:55:31.366853+00:00"
+  },
+  "sb\\lineups\\3788770.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788770.json",
+    "sha256": "b4927c23dcfa97ad2bb38a8ac4d8aa03b3b2e3c2681b12211797975ce30bc2ac",
+    "collected_at": "2026-12-08T17:55:35.565855+00:00"
+  },
+  "sb\\lineups\\3788771.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788771.json",
+    "sha256": "11b38c73e6705c8e0bc461dbbfabdecb46846d11dd9974692ba0d700b0ed49ae",
+    "collected_at": "2026-12-08T17:55:36.608770+00:00"
+  },
+  "sb\\lineups\\3788772.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788772.json",
+    "sha256": "043c4097196afbadb4ee5c0e361a26615ef4c2be19db0dc87df941f276791ed1",
+    "collected_at": "2026-12-08T17:55:36.927548+00:00"
+  },
+  "sb\\lineups\\3788773.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788773.json",
+    "sha256": "a480739dde3ff1bb88d9c6c913af906d8a168cbb51234aa8ff93eff73814192e",
+    "collected_at": "2026-12-08T17:55:24.808601+00:00"
+  },
+  "sb\\lineups\\3788774.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788774.json",
+    "sha256": "49efaef8ecab52ac04d21814143f857293ae48714ad58e79224dbc17147a62e5",
+    "collected_at": "2026-12-08T17:55:36.192388+00:00"
+  },
+  "sb\\lineups\\3788775.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788775.json",
+    "sha256": "ea445a24cdd8938d5a1f1be63ca97d809867f500835cb05e1e5a4c4827b33678",
+    "collected_at": "2026-12-08T17:55:43.262034+00:00"
+  },
+  "sb\\lineups\\3788776.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788776.json",
+    "sha256": "7e73fbf2e16276d0f805fd9ad42bad27e61b7774fa2a3cb6ef27494ef7a7d38e",
+    "collected_at": "2026-12-08T17:55:43.670940+00:00"
+  },
+  "sb\\lineups\\3794685.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3794685.json",
+    "sha256": "d55c575a1f1cf820b8aa65af31e2b02b4f07b6efb88624e4dc85701e7154d25c",
+    "collected_at": "2026-12-08T17:55:27.436314+00:00"
+  },
+  "sb\\lineups\\3794686.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3794686.json",
+    "sha256": "fbb0bbd378adadeb521493f18b8a21fe31cf04f4c479785b7465f5c597db9294",
+    "collected_at": "2026-12-08T17:55:30.938612+00:00"
+  },
+  "sb\\lineups\\3794687.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3794687.json",
+    "sha256": "7469f15c9352094265ccd92bb8e5c6d8a9387b6d90baa878697cff2cff7ef469",
+    "collected_at": "2026-12-08T17:55:26.955490+00:00"
+  },
+  "sb\\lineups\\3794688.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3794688.json",
+    "sha256": "869facb1dc0ac0496d8a912e3fec98dee627b2dbd592ce627d42ec8a520dc933",
+    "collected_at": "2026-12-08T17:55:35.760133+00:00"
+  },
+  "sb\\lineups\\3794689.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3794689.json",
+    "sha256": "78cc28cc6a67ce5a2694beabe46954e351760e9b6dec2702237be3f377fc5407",
+    "collected_at": "2026-12-08T17:55:28.231464+00:00"
+  },
+  "sb\\lineups\\3794690.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3794690.json",
+    "sha256": "2dcc6045c1b8e98fefaacd2ad422d11af9ff15154a505db598c87905c4067c5b",
+    "collected_at": "2026-12-08T17:55:27.188217+00:00"
+  },
+  "sb\\lineups\\3794691.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3794691.json",
+    "sha256": "b0446271a432b24afec2a41c02bd4b9bb6b52687ebc0d95f3449a277d2868b44",
+    "collected_at": "2026-12-08T17:55:40.252101+00:00"
+  },
+  "sb\\lineups\\3794692.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3794692.json",
+    "sha256": "8528350100ee581e9c8bc100eb42adc22ea9cf68592b687c83ca57d3998ce17c",
+    "collected_at": "2026-12-08T17:55:27.816537+00:00"
+  },
+  "sb\\lineups\\3795107.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3795107.json",
+    "sha256": "c62e3f460a16a7180b2631144b2ce0c8ec2f4a582e455433b752c8c05022e94e",
+    "collected_at": "2026-12-08T17:55:28.665332+00:00"
+  },
+  "sb\\lineups\\3795108.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3795108.json",
+    "sha256": "ff47d32bb1de49d435bca1f813f7f6a67f10823008e4cb35d02fb71f2ec544c5",
+    "collected_at": "2026-12-08T17:55:26.494763+00:00"
+  },
+  "sb\\lineups\\3795109.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3795109.json",
+    "sha256": "af258d0fa1788e9e5b3323dc33a075f61709fbb77db69dd96a2ca59cf3d21245",
+    "collected_at": "2026-12-08T17:55:35.121590+00:00"
+  },
+  "sb\\lineups\\3795187.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3795187.json",
+    "sha256": "524de347b9f5f8d3e68855890cd1122c434f1cd0213fc8a5d5a9837c480bcd48",
+    "collected_at": "2026-12-08T17:55:29.129973+00:00"
+  },
+  "sb\\lineups\\3795220.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3795220.json",
+    "sha256": "fedb3245f6413ac3a7f2af6298e55da2fa804e186d92946e453e56f0b9b572d8",
+    "collected_at": "2026-12-08T17:55:29.476270+00:00"
+  },
+  "sb\\lineups\\3795221.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3795221.json",
+    "sha256": "c7bb1b5d0d545b47571b888d7867b403cabfb1af5670be2b90a3c8e732a562a0",
+    "collected_at": "2026-12-08T17:55:39.538346+00:00"
+  },
+  "sb\\lineups\\3795506.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3795506.json",
+    "sha256": "aa1946e85c416d59491547af0bd69962e66a217b01dace416ee7f01fafdaa2cd",
+    "collected_at": "2026-12-08T17:55:30.988205+00:00"
+  },
+  "sb\\lineups\\3930158.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930158.json",
+    "sha256": "f946e4a3c3a6256b208a9ef3440aeb6c1af49e608e895c45a870dc930c585fea",
+    "collected_at": "2026-12-08T17:55:24.304569+00:00"
+  },
+  "sb\\lineups\\3930159.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930159.json",
+    "sha256": "dffedaf5ef728abf7b113a3a4012a28f65bdb9e34b881d9e0adb45b80c24dd10",
+    "collected_at": "2026-12-08T17:55:05.311844+00:00"
+  },
+  "sb\\lineups\\3930160.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930160.json",
+    "sha256": "ed6cac345f87e1a82e560ca8c897ae61017f63dc999284a05c8abb3a651a5dbe",
+    "collected_at": "2026-12-08T17:55:06.665870+00:00"
+  },
+  "sb\\lineups\\3930161.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930161.json",
+    "sha256": "0c2ebf3c2bb90408b5f6c8c9e2aa5456ec87d0bd06fedc889720397e4ec588d2",
+    "collected_at": "2026-12-08T17:55:23.085541+00:00"
+  },
+  "sb\\lineups\\3930162.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930162.json",
+    "sha256": "12669880fc3680e1b03122280c79ca0967d055d8eb1e98743c833fc5fdc3845d",
+    "collected_at": "2026-12-08T17:55:12.001030+00:00"
+  },
+  "sb\\lineups\\3930163.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930163.json",
+    "sha256": "7a204669749c7b304a1934bde67bbae1b559c0b5cdbcddf4a64a1c08780d77de",
+    "collected_at": "2026-12-08T17:55:05.436809+00:00"
+  },
+  "sb\\lineups\\3930164.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930164.json",
+    "sha256": "2e5ec3f77ff83d745dcea977a429685c12a92d2455b9ba7819cb65742d83f0b2",
+    "collected_at": "2026-12-08T17:55:22.945382+00:00"
+  },
+  "sb\\lineups\\3930165.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930165.json",
+    "sha256": "9b452d430591a80be29352d82c756cd87ac8ba24dd9d7324cbc628cddb90d87f",
+    "collected_at": "2026-12-08T17:55:22.477037+00:00"
+  },
+  "sb\\lineups\\3930166.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930166.json",
+    "sha256": "abbb5355442640272a0f14b43d405212924aca571b3e3049a2de19fe6157e7d2",
+    "collected_at": "2026-12-08T17:55:04.426944+00:00"
+  },
+  "sb\\lineups\\3930167.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930167.json",
+    "sha256": "99a63347f75b39891f6721e4025779a822691ac1912f7a6a29bedf4dfde73d9e",
+    "collected_at": "2026-12-08T17:55:21.619079+00:00"
+  },
+  "sb\\lineups\\3930168.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930168.json",
+    "sha256": "a15590f82ca708421b37eeeb23548b0024fd29ce7ac465f15afa2f53628deb2e",
+    "collected_at": "2026-12-08T17:55:22.088284+00:00"
+  },
+  "sb\\lineups\\3930169.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930169.json",
+    "sha256": "6bf1298960c26f0d63a9c68193ad74f2511fd0437c052aed744ad89d98aa2af3",
+    "collected_at": "2026-12-08T17:55:12.754125+00:00"
+  },
+  "sb\\lineups\\3930170.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930170.json",
+    "sha256": "589fc25ee33f20d33d3fae62d59a1fff446fd3ba26f8b3457d3541e56bad805e",
+    "collected_at": "2026-12-08T17:55:06.902862+00:00"
+  },
+  "sb\\lineups\\3930171.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930171.json",
+    "sha256": "d0cc84651a9193afbbe3f9400b6e39c3e34ff21231095e97009f8705cb1b6cd1",
+    "collected_at": "2026-12-08T17:55:15.292531+00:00"
+  },
+  "sb\\lineups\\3930172.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930172.json",
+    "sha256": "229f4431a0d0f49e8dcb5442c8c9890ebbaff5c21b3d206c49b7f72c4401eb67",
+    "collected_at": "2026-12-08T17:55:21.169584+00:00"
+  },
+  "sb\\lineups\\3930173.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930173.json",
+    "sha256": "b3ce1ddc090f8c5bb20744581cf05211eb06229e6f31e872ceb28183d4192a25",
+    "collected_at": "2026-12-08T17:55:20.888503+00:00"
+  },
+  "sb\\lineups\\3930174.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930174.json",
+    "sha256": "ac2a624dc49855e60f6110354c6c25393053b9ba45968aac973a4b1d79991c4b",
+    "collected_at": "2026-12-08T17:55:11.739762+00:00"
+  },
+  "sb\\lineups\\3930175.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930175.json",
+    "sha256": "368f3196644576c56be502eb9a19eceb48d841c72575c5c45c9cb01d69323d0d",
+    "collected_at": "2026-12-08T17:55:23.824878+00:00"
+  },
+  "sb\\lineups\\3930176.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930176.json",
+    "sha256": "36bb5a797208c511190695210816e14a53a48bc7b539b96b3a52e954122e2549",
+    "collected_at": "2026-12-08T17:55:12.361352+00:00"
+  },
+  "sb\\lineups\\3930177.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930177.json",
+    "sha256": "3115d73a574cf597d5d739689136ea61ab9709afaf36dc65d0d63c7b15fc50ef",
+    "collected_at": "2026-12-08T17:55:20.409870+00:00"
+  },
+  "sb\\lineups\\3930178.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930178.json",
+    "sha256": "7c522aa0aacd94e61a59540c57c3dc3cf19e06628500cb7476a49084c7cf7934",
+    "collected_at": "2026-12-08T17:55:06.223842+00:00"
+  },
+  "sb\\lineups\\3930179.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930179.json",
+    "sha256": "6eb473c067e8bbb41964f918fc0548b39e0279a2c5022634d0828d64ad311d9c",
+    "collected_at": "2026-12-08T17:55:19.126546+00:00"
+  },
+  "sb\\lineups\\3930180.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930180.json",
+    "sha256": "605df952ce2e58231d7abf5613b70203e4b33ce27abf820ee41d984c879a9782",
+    "collected_at": "2026-12-08T17:55:14.886276+00:00"
+  },
+  "sb\\lineups\\3930181.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930181.json",
+    "sha256": "83980699763979bbe5693ac3e51dcffaac949944387595b2ea0036ad52e97ea8",
+    "collected_at": "2026-12-08T17:55:05.759254+00:00"
+  },
+  "sb\\lineups\\3930182.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930182.json",
+    "sha256": "5c43cede69d622b01eb030064d669742c08154daa4917513cfea96a0f5470311",
+    "collected_at": "2026-12-08T17:55:18.536897+00:00"
+  },
+  "sb\\lineups\\3930183.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930183.json",
+    "sha256": "7cca73a137b06d2d0d293c9541dba5767b8f6c25df78ae52f88fe8b3674fa75c",
+    "collected_at": "2026-12-08T17:55:23.445546+00:00"
+  },
+  "sb\\lineups\\3930184.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930184.json",
+    "sha256": "b5bbb472f215a696d8aee27e4c996ea70de3f670056faba39eb5e42770728a55",
+    "collected_at": "2026-12-08T17:55:16.320035+00:00"
+  },
+  "sb\\lineups\\3938637.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3938637.json",
+    "sha256": "22dcf11d618b095ee4f4110d8210987592f62f1b02a3e55805b177959f8cee22",
+    "collected_at": "2026-12-08T17:55:09.957281+00:00"
+  },
+  "sb\\lineups\\3938638.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3938638.json",
+    "sha256": "1e5d0aa74becdc06292b5f45faded13054d0cea06b62c922fe65974c1532226d",
+    "collected_at": "2026-12-08T17:55:08.802665+00:00"
+  },
+  "sb\\lineups\\3938639.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3938639.json",
+    "sha256": "0e0c4dfa4e39687296e5086e431e1302a298acf903d0c7235ff9b340f4f747c6",
+    "collected_at": "2026-12-08T17:55:08.405319+00:00"
+  },
+  "sb\\lineups\\3938640.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3938640.json",
+    "sha256": "2a97329006b9e7d9ad4d616bb92997350141834824dfab7611abe106534e6364",
+    "collected_at": "2026-12-08T17:55:09.493144+00:00"
+  },
+  "sb\\lineups\\3938641.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3938641.json",
+    "sha256": "b00203cd0bc93f5accfdbea7b1be0e2c9425a85ec69359532515f74083282826",
+    "collected_at": "2026-12-08T17:55:07.632040+00:00"
+  },
+  "sb\\lineups\\3938642.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3938642.json",
+    "sha256": "4903f75708caf27221b52081e20d4276bd6ee704aa7981d78b414150394922f9",
+    "collected_at": "2026-12-08T17:55:08.020076+00:00"
+  },
+  "sb\\lineups\\3938643.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3938643.json",
+    "sha256": "ec5afc1a3f1d985bdec90afcebd1efc5b06ff043dd4447064b529107c0ea4c4d",
+    "collected_at": "2026-12-08T17:55:07.253000+00:00"
+  },
+  "sb\\lineups\\3938644.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3938644.json",
+    "sha256": "f5383784b1773318848e0634829d2eddf69b794058cf2534f845e115274a3a98",
+    "collected_at": "2026-12-08T17:55:10.554479+00:00"
+  },
+  "sb\\lineups\\3938645.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3938645.json",
+    "sha256": "ce12ed0ad49b8f869f5ead79f135bf2ccff75b320788f58bc4080cb9ca673983",
+    "collected_at": "2026-12-08T17:55:15.929558+00:00"
+  },
+  "sb\\lineups\\3940878.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3940878.json",
+    "sha256": "70c275ac6395ef1071b0434dc42b7efac937f28f85575e2e9b780b608fec05c0",
+    "collected_at": "2026-12-08T17:55:19.995131+00:00"
+  },
+  "sb\\lineups\\3940983.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3940983.json",
+    "sha256": "4b8b6525243311380e6fb8782b11cd3470c1e8317573e3d6e35d5b652e67442d",
+    "collected_at": "2026-12-08T17:55:19.576357+00:00"
+  },
+  "sb\\lineups\\3941017.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3941017.json",
+    "sha256": "85a1fe8dcec1a0e1812d4128f381e3b74adac4cace12c10aad2a5e88b414ca5c",
+    "collected_at": "2026-12-08T17:55:18.141637+00:00"
+  },
+  "sb\\lineups\\3941018.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3941018.json",
+    "sha256": "e6af4c1d3d8f5a31730887fbfe664f1fef3c3aaa800cc240befec0df87c716e2",
+    "collected_at": "2026-12-08T17:55:17.824302+00:00"
+  },
+  "sb\\lineups\\3941019.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3941019.json",
+    "sha256": "d14f9e20cbc27fb99979c6154ffa5c6e52c32c0bf71f7748a739f31db3ff37de",
+    "collected_at": "2026-12-08T17:55:10.981975+00:00"
+  },
+  "sb\\lineups\\3941020.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3941020.json",
+    "sha256": "bb21e31c68f1006ada10de0fd4a93389cfbf428b29824e307da9bec5ba617ab2",
+    "collected_at": "2026-12-08T17:55:17.503280+00:00"
+  },
+  "sb\\lineups\\3941021.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3941021.json",
+    "sha256": "168c082b9194214888007c33a452ee9b316a8c4696e4a9d00d67e3ad8d560d79",
+    "collected_at": "2026-12-08T17:55:17.035929+00:00"
+  },
+  "sb\\lineups\\3941022.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3941022.json",
+    "sha256": "3316a693f06823b062ad4553fe081a7a9e95c242b9be784dc9adb6ca0539d6ad",
+    "collected_at": "2026-12-08T17:55:16.712369+00:00"
+  },
+  "sb\\lineups\\3942226.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3942226.json",
+    "sha256": "e44a3928931ffcddd4e4fb90401bf17b081354ff40ecd206c4ee7ee61e1432ad",
+    "collected_at": "2026-12-08T17:55:15.667983+00:00"
+  },
+  "sb\\lineups\\3942227.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3942227.json",
+    "sha256": "cb481fd31c140fae21ea3b22d8fba20c1117fa1b1f4409f33cfdd1017a584ea5",
+    "collected_at": "2026-12-08T17:55:11.360757+00:00"
+  },
+  "sb\\lineups\\3942349.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3942349.json",
+    "sha256": "45308f6bd15690929344360e66eb89aca37ccfc4dd97d1718fd9036459a94b8f",
+    "collected_at": "2026-12-08T17:55:14.538736+00:00"
+  },
+  "sb\\lineups\\3942382.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3942382.json",
+    "sha256": "8b184dcba7e7dda052f4bef56a710cfad2f23c89a951f7d4e336eaf8d9a8964f",
+    "collected_at": "2026-12-08T17:55:14.212527+00:00"
+  },
+  "sb\\lineups\\3942752.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3942752.json",
+    "sha256": "39671e8772f4403783f2786ea289b640cdb27b6b5b1970078e06cf214b1bcc92",
+    "collected_at": "2026-12-08T17:55:13.823148+00:00"
+  },
+  "sb\\lineups\\3942819.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3942819.json",
+    "sha256": "3863aa0d79d06e9a1fb36ee4827bf3258562934a06a6c6fc0c5d3c415eb8d204",
+    "collected_at": "2026-12-08T17:55:13.255730+00:00"
+  },
+  "sb\\lineups\\3943043.json.gz": {
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3943043.json",
+    "sha256": "0695380d796c7e7432fbef0493a54490dace9a343b7f3cb613c7358c0c0f5d4c",
+    "collected_at": "2026-12-08T17:55:13.429818+00:00"
+  }
+}

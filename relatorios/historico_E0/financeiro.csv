@@ -1,0 +1,6 @@
+modelo,fracao_bp,ordens,liquidadas,expiradas,exposicao_max_cent,saldo_final_cent
+forma_mando,100,51,18,33,3994,9650
+forma_mando,500,10,2,8,4000,10578
+forma_mando,1000,5,0,5,4000,10000
+forma_mando,1500,4,0,4,4000,10000
+forma_mando,2000,3,0,3,4000,10000

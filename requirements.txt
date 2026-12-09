@@ -1,0 +1,8 @@
+numpy==2.3.2
+pandas==2.2.3
+numba==0.68.1
+matplotlib>=3.8,<4
+tzdata>=2024.1
+scipy==1.15.3
+scikit-learn==1.6.1
+threadpoolctl>=3.1,<4

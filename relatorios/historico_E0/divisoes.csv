@@ -1,0 +1,381 @@
+event_id,kickoff,divisao
+E0|2024-08-16|Man United|Fulham,2024-08-16 19:00:00+00:00,treino
+E0|2024-08-17|Ipswich|Liverpool,2024-08-17 11:30:00+00:00,treino
+E0|2024-08-17|Arsenal|Wolves,2024-08-17 14:00:00+00:00,treino
+E0|2024-08-17|Everton|Brighton,2024-08-17 14:00:00+00:00,treino
+E0|2024-08-17|Newcastle|Southampton,2024-08-17 14:00:00+00:00,treino
+E0|2024-08-17|Nott'm Forest|Bournemouth,2024-08-17 14:00:00+00:00,treino
+E0|2024-08-17|West Ham|Aston Villa,2024-08-17 16:30:00+00:00,treino
+E0|2024-08-18|Brentford|Crystal Palace,2024-08-18 13:00:00+00:00,treino
+E0|2024-08-18|Chelsea|Man City,2024-08-18 15:30:00+00:00,treino
+E0|2024-08-19|Leicester|Tottenham,2024-08-19 19:00:00+00:00,treino
+E0|2024-08-24|Brighton|Man United,2024-08-24 11:30:00+00:00,treino
+E0|2024-08-24|Crystal Palace|West Ham,2024-08-24 14:00:00+00:00,treino
+E0|2024-08-24|Fulham|Leicester,2024-08-24 14:00:00+00:00,treino
+E0|2024-08-24|Man City|Ipswich,2024-08-24 14:00:00+00:00,treino
+E0|2024-08-24|Southampton|Nott'm Forest,2024-08-24 14:00:00+00:00,treino
+E0|2024-08-24|Tottenham|Everton,2024-08-24 14:00:00+00:00,treino
+E0|2024-08-24|Aston Villa|Arsenal,2024-08-24 16:30:00+00:00,treino
+E0|2024-08-25|Bournemouth|Newcastle,2024-08-25 13:00:00+00:00,treino
+E0|2024-08-25|Wolves|Chelsea,2024-08-25 13:00:00+00:00,treino
+E0|2024-08-25|Liverpool|Brentford,2024-08-25 15:30:00+00:00,treino
+E0|2024-08-31|Arsenal|Brighton,2024-08-31 11:30:00+00:00,treino
+E0|2024-08-31|Brentford|Southampton,2024-08-31 14:00:00+00:00,treino
+E0|2024-08-31|Everton|Bournemouth,2024-08-31 14:00:00+00:00,treino
+E0|2024-08-31|Ipswich|Fulham,2024-08-31 14:00:00+00:00,treino
+E0|2024-08-31|Leicester|Aston Villa,2024-08-31 14:00:00+00:00,treino
+E0|2024-08-31|Nott'm Forest|Wolves,2024-08-31 14:00:00+00:00,treino
+E0|2024-08-31|West Ham|Man City,2024-08-31 16:30:00+00:00,treino
+E0|2024-09-01|Chelsea|Crystal Palace,2024-09-01 12:30:00+00:00,treino
+E0|2024-09-01|Newcastle|Tottenham,2024-09-01 12:30:00+00:00,treino
+E0|2024-09-01|Man United|Liverpool,2024-09-01 15:00:00+00:00,treino
+E0|2024-09-14|Southampton|Man United,2024-09-14 11:30:00+00:00,treino
+E0|2024-09-14|Brighton|Ipswich,2024-09-14 14:00:00+00:00,treino
+E0|2024-09-14|Crystal Palace|Leicester,2024-09-14 14:00:00+00:00,treino
+E0|2024-09-14|Fulham|West Ham,2024-09-14 14:00:00+00:00,treino
+E0|2024-09-14|Liverpool|Nott'm Forest,2024-09-14 14:00:00+00:00,treino
+E0|2024-09-14|Man City|Brentford,2024-09-14 14:00:00+00:00,treino
+E0|2024-09-14|Aston Villa|Everton,2024-09-14 16:30:00+00:00,treino
+E0|2024-09-14|Bournemouth|Chelsea,2024-09-14 19:00:00+00:00,treino
+E0|2024-09-15|Tottenham|Arsenal,2024-09-15 13:00:00+00:00,treino
+E0|2024-09-15|Wolves|Newcastle,2024-09-15 15:30:00+00:00,treino
+E0|2024-09-21|West Ham|Chelsea,2024-09-21 11:30:00+00:00,treino
+E0|2024-09-21|Aston Villa|Wolves,2024-09-21 14:00:00+00:00,treino
+E0|2024-09-21|Fulham|Newcastle,2024-09-21 14:00:00+00:00,treino
+E0|2024-09-21|Leicester|Everton,2024-09-21 14:00:00+00:00,treino
+E0|2024-09-21|Liverpool|Bournemouth,2024-09-21 14:00:00+00:00,treino
+E0|2024-09-21|Southampton|Ipswich,2024-09-21 14:00:00+00:00,treino
+E0|2024-09-21|Tottenham|Brentford,2024-09-21 14:00:00+00:00,treino
+E0|2024-09-21|Crystal Palace|Man United,2024-09-21 16:30:00+00:00,treino
+E0|2024-09-22|Brighton|Nott'm Forest,2024-09-22 13:00:00+00:00,treino
+E0|2024-09-22|Man City|Arsenal,2024-09-22 15:30:00+00:00,treino
+E0|2024-09-28|Newcastle|Man City,2024-09-28 11:30:00+00:00,treino
+E0|2024-09-28|Arsenal|Leicester,2024-09-28 14:00:00+00:00,treino
+E0|2024-09-28|Brentford|West Ham,2024-09-28 14:00:00+00:00,treino
+E0|2024-09-28|Chelsea|Brighton,2024-09-28 14:00:00+00:00,treino
+E0|2024-09-28|Everton|Crystal Palace,2024-09-28 14:00:00+00:00,treino
+E0|2024-09-28|Nott'm Forest|Fulham,2024-09-28 14:00:00+00:00,treino
+E0|2024-09-28|Wolves|Liverpool,2024-09-28 16:30:00+00:00,treino
+E0|2024-09-29|Ipswich|Aston Villa,2024-09-29 13:00:00+00:00,treino
+E0|2024-09-29|Man United|Tottenham,2024-09-29 15:30:00+00:00,treino
+E0|2024-09-30|Bournemouth|Southampton,2024-09-30 19:00:00+00:00,treino
+E0|2024-10-05|Crystal Palace|Liverpool,2024-10-05 11:30:00+00:00,treino
+E0|2024-10-05|Arsenal|Southampton,2024-10-05 14:00:00+00:00,treino
+E0|2024-10-05|Brentford|Wolves,2024-10-05 14:00:00+00:00,treino
+E0|2024-10-05|Leicester|Bournemouth,2024-10-05 14:00:00+00:00,treino
+E0|2024-10-05|Man City|Fulham,2024-10-05 14:00:00+00:00,treino
+E0|2024-10-05|West Ham|Ipswich,2024-10-05 14:00:00+00:00,treino
+E0|2024-10-05|Everton|Newcastle,2024-10-05 16:30:00+00:00,treino
+E0|2024-10-06|Aston Villa|Man United,2024-10-06 13:00:00+00:00,treino
+E0|2024-10-06|Chelsea|Nott'm Forest,2024-10-06 13:00:00+00:00,treino
+E0|2024-10-06|Brighton|Tottenham,2024-10-06 15:30:00+00:00,treino
+E0|2024-10-19|Tottenham|West Ham,2024-10-19 11:30:00+00:00,treino
+E0|2024-10-19|Fulham|Aston Villa,2024-10-19 14:00:00+00:00,treino
+E0|2024-10-19|Ipswich|Everton,2024-10-19 14:00:00+00:00,treino
+E0|2024-10-19|Man United|Brentford,2024-10-19 14:00:00+00:00,treino
+E0|2024-10-19|Newcastle|Brighton,2024-10-19 14:00:00+00:00,treino
+E0|2024-10-19|Southampton|Leicester,2024-10-19 14:00:00+00:00,treino
+E0|2024-10-19|Bournemouth|Arsenal,2024-10-19 16:30:00+00:00,treino
+E0|2024-10-20|Wolves|Man City,2024-10-20 13:00:00+00:00,treino
+E0|2024-10-20|Liverpool|Chelsea,2024-10-20 15:30:00+00:00,treino
+E0|2024-10-21|Nott'm Forest|Crystal Palace,2024-10-21 19:00:00+00:00,treino
+E0|2024-10-25|Leicester|Nott'm Forest,2024-10-25 19:00:00+00:00,treino
+E0|2024-10-26|Aston Villa|Bournemouth,2024-10-26 14:00:00+00:00,treino
+E0|2024-10-26|Brentford|Ipswich,2024-10-26 14:00:00+00:00,treino
+E0|2024-10-26|Brighton|Wolves,2024-10-26 14:00:00+00:00,treino
+E0|2024-10-26|Man City|Southampton,2024-10-26 14:00:00+00:00,treino
+E0|2024-10-26|Everton|Fulham,2024-10-26 16:30:00+00:00,treino
+E0|2024-10-27|Chelsea|Newcastle,2024-10-27 14:00:00+00:00,treino
+E0|2024-10-27|Crystal Palace|Tottenham,2024-10-27 14:00:00+00:00,treino
+E0|2024-10-27|West Ham|Man United,2024-10-27 14:00:00+00:00,treino
+E0|2024-10-27|Arsenal|Liverpool,2024-10-27 16:30:00+00:00,treino
+E0|2024-11-02|Newcastle|Arsenal,2024-11-02 12:30:00+00:00,treino
+E0|2024-11-02|Bournemouth|Man City,2024-11-02 15:00:00+00:00,treino
+E0|2024-11-02|Ipswich|Leicester,2024-11-02 15:00:00+00:00,treino
+E0|2024-11-02|Liverpool|Brighton,2024-11-02 15:00:00+00:00,treino
+E0|2024-11-02|Nott'm Forest|West Ham,2024-11-02 15:00:00+00:00,treino
+E0|2024-11-02|Southampton|Everton,2024-11-02 15:00:00+00:00,treino
+E0|2024-11-02|Wolves|Crystal Palace,2024-11-02 17:30:00+00:00,treino
+E0|2024-11-03|Tottenham|Aston Villa,2024-11-03 14:00:00+00:00,treino
+E0|2024-11-03|Man United|Chelsea,2024-11-03 16:30:00+00:00,treino
+E0|2024-11-04|Fulham|Brentford,2024-11-04 20:00:00+00:00,treino
+E0|2024-11-09|Brentford|Bournemouth,2024-11-09 15:00:00+00:00,treino
+E0|2024-11-09|Crystal Palace|Fulham,2024-11-09 15:00:00+00:00,treino
+E0|2024-11-09|West Ham|Everton,2024-11-09 15:00:00+00:00,treino
+E0|2024-11-09|Wolves|Southampton,2024-11-09 15:00:00+00:00,treino
+E0|2024-11-09|Brighton|Man City,2024-11-09 17:30:00+00:00,treino
+E0|2024-11-09|Liverpool|Aston Villa,2024-11-09 20:00:00+00:00,treino
+E0|2024-11-10|Man United|Leicester,2024-11-10 14:00:00+00:00,treino
+E0|2024-11-10|Nott'm Forest|Newcastle,2024-11-10 14:00:00+00:00,treino
+E0|2024-11-10|Tottenham|Ipswich,2024-11-10 14:00:00+00:00,treino
+E0|2024-11-10|Chelsea|Arsenal,2024-11-10 16:30:00+00:00,treino
+E0|2024-11-23|Leicester|Chelsea,2024-11-23 12:30:00+00:00,treino
+E0|2024-11-23|Arsenal|Nott'm Forest,2024-11-23 15:00:00+00:00,treino
+E0|2024-11-23|Aston Villa|Crystal Palace,2024-11-23 15:00:00+00:00,treino
+E0|2024-11-23|Bournemouth|Brighton,2024-11-23 15:00:00+00:00,treino
+E0|2024-11-23|Everton|Brentford,2024-11-23 15:00:00+00:00,treino
+E0|2024-11-23|Fulham|Wolves,2024-11-23 15:00:00+00:00,treino
+E0|2024-11-23|Man City|Tottenham,2024-11-23 17:30:00+00:00,treino
+E0|2024-11-24|Southampton|Liverpool,2024-11-24 14:00:00+00:00,treino
+E0|2024-11-24|Ipswich|Man United,2024-11-24 16:30:00+00:00,treino
+E0|2024-11-25|Newcastle|West Ham,2024-11-25 20:00:00+00:00,treino
+E0|2024-11-29|Brighton|Southampton,2024-11-29 20:00:00+00:00,treino
+E0|2024-11-30|Brentford|Leicester,2024-11-30 15:00:00+00:00,treino
+E0|2024-11-30|Crystal Palace|Newcastle,2024-11-30 15:00:00+00:00,treino
+E0|2024-11-30|Nott'm Forest|Ipswich,2024-11-30 15:00:00+00:00,treino
+E0|2024-11-30|Wolves|Bournemouth,2024-11-30 15:00:00+00:00,treino
+E0|2024-11-30|West Ham|Arsenal,2024-11-30 17:30:00+00:00,treino
+E0|2024-12-01|Chelsea|Aston Villa,2024-12-01 13:30:00+00:00,treino
+E0|2024-12-01|Man United|Everton,2024-12-01 13:30:00+00:00,treino
+E0|2024-12-01|Tottenham|Fulham,2024-12-01 13:30:00+00:00,treino
+E0|2024-12-01|Liverpool|Man City,2024-12-01 16:00:00+00:00,treino
+E0|2024-12-03|Ipswich|Crystal Palace,2024-12-03 19:30:00+00:00,treino
+E0|2024-12-03|Leicester|West Ham,2024-12-03 20:15:00+00:00,treino
+E0|2024-12-04|Everton|Wolves,2024-12-04 19:30:00+00:00,treino
+E0|2024-12-04|Man City|Nott'm Forest,2024-12-04 19:30:00+00:00,treino
+E0|2024-12-04|Newcastle|Liverpool,2024-12-04 19:30:00+00:00,treino
+E0|2024-12-04|Southampton|Chelsea,2024-12-04 19:30:00+00:00,treino
+E0|2024-12-04|Arsenal|Man United,2024-12-04 20:15:00+00:00,treino
+E0|2024-12-04|Aston Villa|Brentford,2024-12-04 20:15:00+00:00,treino
+E0|2024-12-05|Fulham|Brighton,2024-12-05 19:30:00+00:00,treino
+E0|2024-12-05|Bournemouth|Tottenham,2024-12-05 20:15:00+00:00,treino
+E0|2024-12-07|Aston Villa|Southampton,2024-12-07 15:00:00+00:00,treino
+E0|2024-12-07|Brentford|Newcastle,2024-12-07 15:00:00+00:00,treino
+E0|2024-12-07|Crystal Palace|Man City,2024-12-07 15:00:00+00:00,treino
+E0|2024-12-07|Man United|Nott'm Forest,2024-12-07 17:30:00+00:00,treino
+E0|2024-12-08|Fulham|Arsenal,2024-12-08 14:00:00+00:00,treino
+E0|2024-12-08|Ipswich|Bournemouth,2024-12-08 14:00:00+00:00,treino
+E0|2024-12-08|Leicester|Brighton,2024-12-08 14:00:00+00:00,treino
+E0|2024-12-08|Tottenham|Chelsea,2024-12-08 16:30:00+00:00,treino
+E0|2024-12-09|West Ham|Wolves,2024-12-09 20:00:00+00:00,treino
+E0|2024-12-14|Arsenal|Everton,2024-12-14 15:00:00+00:00,treino
+E0|2024-12-14|Liverpool|Fulham,2024-12-14 15:00:00+00:00,treino
+E0|2024-12-14|Newcastle|Leicester,2024-12-14 15:00:00+00:00,treino
+E0|2024-12-14|Wolves|Ipswich,2024-12-14 15:00:00+00:00,treino
+E0|2024-12-14|Nott'm Forest|Aston Villa,2024-12-14 17:30:00+00:00,treino
+E0|2024-12-15|Brighton|Crystal Palace,2024-12-15 14:00:00+00:00,treino
+E0|2024-12-15|Man City|Man United,2024-12-15 16:30:00+00:00,treino
+E0|2024-12-15|Chelsea|Brentford,2024-12-15 19:00:00+00:00,treino
+E0|2024-12-15|Southampton|Tottenham,2024-12-15 19:00:00+00:00,treino
+E0|2024-12-16|Bournemouth|West Ham,2024-12-16 20:00:00+00:00,treino
+E0|2024-12-21|Aston Villa|Man City,2024-12-21 12:30:00+00:00,treino
+E0|2024-12-21|Brentford|Nott'm Forest,2024-12-21 15:00:00+00:00,treino
+E0|2024-12-21|Ipswich|Newcastle,2024-12-21 15:00:00+00:00,treino
+E0|2024-12-21|West Ham|Brighton,2024-12-21 15:00:00+00:00,treino
+E0|2024-12-21|Crystal Palace|Arsenal,2024-12-21 17:30:00+00:00,treino
+E0|2024-12-22|Everton|Chelsea,2024-12-22 14:00:00+00:00,treino
+E0|2024-12-22|Fulham|Southampton,2024-12-22 14:00:00+00:00,treino
+E0|2024-12-22|Leicester|Wolves,2024-12-22 14:00:00+00:00,treino
+E0|2024-12-22|Man United|Bournemouth,2024-12-22 14:00:00+00:00,treino
+E0|2024-12-22|Tottenham|Liverpool,2024-12-22 16:30:00+00:00,treino
+E0|2024-12-26|Man City|Everton,2024-12-26 12:30:00+00:00,treino
+E0|2024-12-26|Bournemouth|Crystal Palace,2024-12-26 15:00:00+00:00,treino
+E0|2024-12-26|Chelsea|Fulham,2024-12-26 15:00:00+00:00,treino
+E0|2024-12-26|Newcastle|Aston Villa,2024-12-26 15:00:00+00:00,treino
+E0|2024-12-26|Nott'm Forest|Tottenham,2024-12-26 15:00:00+00:00,treino
+E0|2024-12-26|Southampton|West Ham,2024-12-26 15:00:00+00:00,treino
+E0|2024-12-26|Wolves|Man United,2024-12-26 17:30:00+00:00,treino
+E0|2024-12-26|Liverpool|Leicester,2024-12-26 20:00:00+00:00,treino
+E0|2024-12-27|Brighton|Brentford,2024-12-27 19:30:00+00:00,treino
+E0|2024-12-27|Arsenal|Ipswich,2024-12-27 20:15:00+00:00,treino
+E0|2024-12-29|Leicester|Man City,2024-12-29 14:30:00+00:00,treino
+E0|2024-12-29|Crystal Palace|Southampton,2024-12-29 15:00:00+00:00,treino
+E0|2024-12-29|Everton|Nott'm Forest,2024-12-29 15:00:00+00:00,treino
+E0|2024-12-29|Fulham|Bournemouth,2024-12-29 15:00:00+00:00,treino
+E0|2024-12-29|Tottenham|Wolves,2024-12-29 15:00:00+00:00,treino
+E0|2024-12-29|West Ham|Liverpool,2024-12-29 17:15:00+00:00,treino
+E0|2024-12-30|Aston Villa|Brighton,2024-12-30 19:45:00+00:00,treino
+E0|2024-12-30|Ipswich|Chelsea,2024-12-30 19:45:00+00:00,treino
+E0|2024-12-30|Man United|Newcastle,2024-12-30 20:00:00+00:00,treino
+E0|2025-01-01|Brentford|Arsenal,2025-01-01 17:30:00+00:00,treino
+E0|2025-01-04|Tottenham|Newcastle,2025-01-04 12:30:00+00:00,treino
+E0|2025-01-04|Aston Villa|Leicester,2025-01-04 15:00:00+00:00,treino
+E0|2025-01-04|Bournemouth|Everton,2025-01-04 15:00:00+00:00,treino
+E0|2025-01-04|Crystal Palace|Chelsea,2025-01-04 15:00:00+00:00,treino
+E0|2025-01-04|Man City|West Ham,2025-01-04 15:00:00+00:00,treino
+E0|2025-01-04|Southampton|Brentford,2025-01-04 15:00:00+00:00,treino
+E0|2025-01-04|Brighton|Arsenal,2025-01-04 17:30:00+00:00,treino
+E0|2025-01-05|Fulham|Ipswich,2025-01-05 14:00:00+00:00,treino
+E0|2025-01-05|Liverpool|Man United,2025-01-05 16:30:00+00:00,treino
+E0|2025-01-06|Wolves|Nott'm Forest,2025-01-06 20:00:00+00:00,treino
+E0|2025-01-14|Brentford|Man City,2025-01-14 19:30:00+00:00,treino
+E0|2025-01-14|Chelsea|Bournemouth,2025-01-14 19:30:00+00:00,treino
+E0|2025-01-14|West Ham|Fulham,2025-01-14 19:30:00+00:00,treino
+E0|2025-01-14|Nott'm Forest|Liverpool,2025-01-14 20:00:00+00:00,treino
+E0|2025-01-15|Everton|Aston Villa,2025-01-15 19:30:00+00:00,treino
+E0|2025-01-15|Leicester|Crystal Palace,2025-01-15 19:30:00+00:00,treino
+E0|2025-01-15|Newcastle|Wolves,2025-01-15 19:30:00+00:00,treino
+E0|2025-01-15|Arsenal|Tottenham,2025-01-15 20:00:00+00:00,treino
+E0|2025-01-16|Ipswich|Brighton,2025-01-16 19:30:00+00:00,treino
+E0|2025-01-16|Man United|Southampton,2025-01-16 20:00:00+00:00,treino
+E0|2025-01-18|Newcastle|Bournemouth,2025-01-18 12:30:00+00:00,treino
+E0|2025-01-18|Brentford|Liverpool,2025-01-18 15:00:00+00:00,treino
+E0|2025-01-18|Leicester|Fulham,2025-01-18 15:00:00+00:00,treino
+E0|2025-01-18|West Ham|Crystal Palace,2025-01-18 15:00:00+00:00,treino
+E0|2025-01-18|Arsenal|Aston Villa,2025-01-18 17:30:00+00:00,treino
+E0|2025-01-19|Everton|Tottenham,2025-01-19 14:00:00+00:00,treino
+E0|2025-01-19|Man United|Brighton,2025-01-19 14:00:00+00:00,treino
+E0|2025-01-19|Nott'm Forest|Southampton,2025-01-19 14:00:00+00:00,treino
+E0|2025-01-19|Ipswich|Man City,2025-01-19 16:30:00+00:00,treino
+E0|2025-01-20|Chelsea|Wolves,2025-01-20 20:00:00+00:00,treino
+E0|2025-01-25|Bournemouth|Nott'm Forest,2025-01-25 15:00:00+00:00,treino
+E0|2025-01-25|Brighton|Everton,2025-01-25 15:00:00+00:00,treino
+E0|2025-01-25|Liverpool|Ipswich,2025-01-25 15:00:00+00:00,treino
+E0|2025-01-25|Southampton|Newcastle,2025-01-25 15:00:00+00:00,treino
+E0|2025-01-25|Wolves|Arsenal,2025-01-25 15:00:00+00:00,treino
+E0|2025-01-25|Man City|Chelsea,2025-01-25 17:30:00+00:00,treino
+E0|2025-01-26|Crystal Palace|Brentford,2025-01-26 14:00:00+00:00,treino
+E0|2025-01-26|Tottenham|Leicester,2025-01-26 14:00:00+00:00,treino
+E0|2025-01-26|Aston Villa|West Ham,2025-01-26 16:30:00+00:00,treino
+E0|2025-01-26|Fulham|Man United,2025-01-26 19:00:00+00:00,treino
+E0|2025-02-01|Nott'm Forest|Brighton,2025-02-01 12:30:00+00:00,validacao
+E0|2025-02-01|Bournemouth|Liverpool,2025-02-01 15:00:00+00:00,validacao
+E0|2025-02-01|Everton|Leicester,2025-02-01 15:00:00+00:00,validacao
+E0|2025-02-01|Ipswich|Southampton,2025-02-01 15:00:00+00:00,validacao
+E0|2025-02-01|Newcastle|Fulham,2025-02-01 15:00:00+00:00,validacao
+E0|2025-02-01|Wolves|Aston Villa,2025-02-01 17:30:00+00:00,validacao
+E0|2025-02-02|Brentford|Tottenham,2025-02-02 14:00:00+00:00,validacao
+E0|2025-02-02|Man United|Crystal Palace,2025-02-02 14:00:00+00:00,validacao
+E0|2025-02-02|Arsenal|Man City,2025-02-02 16:30:00+00:00,validacao
+E0|2025-02-03|Chelsea|West Ham,2025-02-03 20:00:00+00:00,validacao
+E0|2025-02-12|Everton|Liverpool,2025-02-12 19:30:00+00:00,validacao
+E0|2025-02-14|Brighton|Chelsea,2025-02-14 20:00:00+00:00,validacao
+E0|2025-02-15|Leicester|Arsenal,2025-02-15 12:30:00+00:00,validacao
+E0|2025-02-15|Aston Villa|Ipswich,2025-02-15 15:00:00+00:00,validacao
+E0|2025-02-15|Fulham|Nott'm Forest,2025-02-15 15:00:00+00:00,validacao
+E0|2025-02-15|Man City|Newcastle,2025-02-15 15:00:00+00:00,validacao
+E0|2025-02-15|Southampton|Bournemouth,2025-02-15 15:00:00+00:00,validacao
+E0|2025-02-15|West Ham|Brentford,2025-02-15 15:00:00+00:00,validacao
+E0|2025-02-15|Crystal Palace|Everton,2025-02-15 17:30:00+00:00,validacao
+E0|2025-02-16|Liverpool|Wolves,2025-02-16 14:00:00+00:00,validacao
+E0|2025-02-16|Tottenham|Man United,2025-02-16 16:30:00+00:00,validacao
+E0|2025-02-19|Aston Villa|Liverpool,2025-02-19 19:30:00+00:00,validacao
+E0|2025-02-21|Leicester|Brentford,2025-02-21 20:00:00+00:00,validacao
+E0|2025-02-22|Everton|Man United,2025-02-22 12:30:00+00:00,validacao
+E0|2025-02-22|Arsenal|West Ham,2025-02-22 15:00:00+00:00,validacao
+E0|2025-02-22|Bournemouth|Wolves,2025-02-22 15:00:00+00:00,validacao
+E0|2025-02-22|Fulham|Crystal Palace,2025-02-22 15:00:00+00:00,validacao
+E0|2025-02-22|Ipswich|Tottenham,2025-02-22 15:00:00+00:00,validacao
+E0|2025-02-22|Southampton|Brighton,2025-02-22 15:00:00+00:00,validacao
+E0|2025-02-22|Aston Villa|Chelsea,2025-02-22 17:30:00+00:00,validacao
+E0|2025-02-23|Newcastle|Nott'm Forest,2025-02-23 14:00:00+00:00,validacao
+E0|2025-02-23|Man City|Liverpool,2025-02-23 16:30:00+00:00,validacao
+E0|2025-02-25|Brighton|Bournemouth,2025-02-25 19:30:00+00:00,validacao
+E0|2025-02-25|Crystal Palace|Aston Villa,2025-02-25 19:30:00+00:00,validacao
+E0|2025-02-25|Wolves|Fulham,2025-02-25 19:30:00+00:00,validacao
+E0|2025-02-25|Chelsea|Southampton,2025-02-25 20:15:00+00:00,validacao
+E0|2025-02-26|Brentford|Everton,2025-02-26 19:30:00+00:00,validacao
+E0|2025-02-26|Man United|Ipswich,2025-02-26 19:30:00+00:00,validacao
+E0|2025-02-26|Nott'm Forest|Arsenal,2025-02-26 19:30:00+00:00,validacao
+E0|2025-02-26|Tottenham|Man City,2025-02-26 19:30:00+00:00,validacao
+E0|2025-02-26|Liverpool|Newcastle,2025-02-26 20:15:00+00:00,validacao
+E0|2025-02-27|West Ham|Leicester,2025-02-27 20:00:00+00:00,validacao
+E0|2025-03-08|Nott'm Forest|Man City,2025-03-08 12:30:00+00:00,validacao
+E0|2025-03-08|Brighton|Fulham,2025-03-08 15:00:00+00:00,validacao
+E0|2025-03-08|Crystal Palace|Ipswich,2025-03-08 15:00:00+00:00,validacao
+E0|2025-03-08|Liverpool|Southampton,2025-03-08 15:00:00+00:00,validacao
+E0|2025-03-08|Brentford|Aston Villa,2025-03-08 17:30:00+00:00,validacao
+E0|2025-03-08|Wolves|Everton,2025-03-08 20:00:00+00:00,validacao
+E0|2025-03-09|Chelsea|Leicester,2025-03-09 14:00:00+00:00,validacao
+E0|2025-03-09|Tottenham|Bournemouth,2025-03-09 14:00:00+00:00,validacao
+E0|2025-03-09|Man United|Arsenal,2025-03-09 16:30:00+00:00,validacao
+E0|2025-03-10|West Ham|Newcastle,2025-03-10 20:00:00+00:00,validacao
+E0|2025-03-15|Everton|West Ham,2025-03-15 15:00:00+00:00,validacao
+E0|2025-03-15|Ipswich|Nott'm Forest,2025-03-15 15:00:00+00:00,validacao
+E0|2025-03-15|Man City|Brighton,2025-03-15 15:00:00+00:00,validacao
+E0|2025-03-15|Southampton|Wolves,2025-03-15 15:00:00+00:00,validacao
+E0|2025-03-15|Bournemouth|Brentford,2025-03-15 17:30:00+00:00,validacao
+E0|2025-03-16|Arsenal|Chelsea,2025-03-16 13:30:00+00:00,validacao
+E0|2025-03-16|Fulham|Tottenham,2025-03-16 13:30:00+00:00,validacao
+E0|2025-03-16|Leicester|Man United,2025-03-16 19:00:00+00:00,validacao
+E0|2025-04-01|Arsenal|Fulham,2025-04-01 18:45:00+00:00,teste
+E0|2025-04-01|Wolves|West Ham,2025-04-01 18:45:00+00:00,teste
+E0|2025-04-01|Nott'm Forest|Man United,2025-04-01 19:00:00+00:00,teste
+E0|2025-04-02|Bournemouth|Ipswich,2025-04-02 18:45:00+00:00,teste
+E0|2025-04-02|Brighton|Aston Villa,2025-04-02 18:45:00+00:00,teste
+E0|2025-04-02|Man City|Leicester,2025-04-02 18:45:00+00:00,teste
+E0|2025-04-02|Newcastle|Brentford,2025-04-02 18:45:00+00:00,teste
+E0|2025-04-02|Southampton|Crystal Palace,2025-04-02 18:45:00+00:00,teste
+E0|2025-04-02|Liverpool|Everton,2025-04-02 19:00:00+00:00,teste
+E0|2025-04-03|Chelsea|Tottenham,2025-04-03 19:00:00+00:00,teste
+E0|2025-04-05|Everton|Arsenal,2025-04-05 11:30:00+00:00,teste
+E0|2025-04-05|Crystal Palace|Brighton,2025-04-05 14:00:00+00:00,teste
+E0|2025-04-05|Ipswich|Wolves,2025-04-05 14:00:00+00:00,teste
+E0|2025-04-05|West Ham|Bournemouth,2025-04-05 14:00:00+00:00,teste
+E0|2025-04-05|Aston Villa|Nott'm Forest,2025-04-05 16:30:00+00:00,teste
+E0|2025-04-06|Brentford|Chelsea,2025-04-06 13:00:00+00:00,teste
+E0|2025-04-06|Fulham|Liverpool,2025-04-06 13:00:00+00:00,teste
+E0|2025-04-06|Tottenham|Southampton,2025-04-06 13:00:00+00:00,teste
+E0|2025-04-06|Man United|Man City,2025-04-06 15:30:00+00:00,teste
+E0|2025-04-07|Leicester|Newcastle,2025-04-07 19:00:00+00:00,teste
+E0|2025-04-12|Man City|Crystal Palace,2025-04-12 11:30:00+00:00,teste
+E0|2025-04-12|Brighton|Leicester,2025-04-12 14:00:00+00:00,teste
+E0|2025-04-12|Nott'm Forest|Everton,2025-04-12 14:00:00+00:00,teste
+E0|2025-04-12|Southampton|Aston Villa,2025-04-12 14:00:00+00:00,teste
+E0|2025-04-12|Arsenal|Brentford,2025-04-12 16:30:00+00:00,teste
+E0|2025-04-13|Chelsea|Ipswich,2025-04-13 13:00:00+00:00,teste
+E0|2025-04-13|Liverpool|West Ham,2025-04-13 13:00:00+00:00,teste
+E0|2025-04-13|Wolves|Tottenham,2025-04-13 13:00:00+00:00,teste
+E0|2025-04-13|Newcastle|Man United,2025-04-13 15:30:00+00:00,teste
+E0|2025-04-14|Bournemouth|Fulham,2025-04-14 19:00:00+00:00,teste
+E0|2025-04-16|Newcastle|Crystal Palace,2025-04-16 18:30:00+00:00,teste
+E0|2025-04-19|Brentford|Brighton,2025-04-19 14:00:00+00:00,teste
+E0|2025-04-19|Crystal Palace|Bournemouth,2025-04-19 14:00:00+00:00,teste
+E0|2025-04-19|Everton|Man City,2025-04-19 14:00:00+00:00,teste
+E0|2025-04-19|West Ham|Southampton,2025-04-19 14:00:00+00:00,teste
+E0|2025-04-19|Aston Villa|Newcastle,2025-04-19 16:30:00+00:00,teste
+E0|2025-04-20|Fulham|Chelsea,2025-04-20 13:00:00+00:00,teste
+E0|2025-04-20|Ipswich|Arsenal,2025-04-20 13:00:00+00:00,teste
+E0|2025-04-20|Man United|Wolves,2025-04-20 13:00:00+00:00,teste
+E0|2025-04-20|Leicester|Liverpool,2025-04-20 15:30:00+00:00,teste
+E0|2025-04-21|Tottenham|Nott'm Forest,2025-04-21 19:00:00+00:00,teste
+E0|2025-04-22|Man City|Aston Villa,2025-04-22 19:00:00+00:00,teste
+E0|2025-04-23|Arsenal|Crystal Palace,2025-04-23 19:00:00+00:00,teste
+E0|2025-04-26|Chelsea|Everton,2025-04-26 11:30:00+00:00,teste
+E0|2025-04-26|Brighton|West Ham,2025-04-26 14:00:00+00:00,teste
+E0|2025-04-26|Newcastle|Ipswich,2025-04-26 14:00:00+00:00,teste
+E0|2025-04-26|Southampton|Fulham,2025-04-26 14:00:00+00:00,teste
+E0|2025-04-26|Wolves|Leicester,2025-04-26 14:00:00+00:00,teste
+E0|2025-04-27|Bournemouth|Man United,2025-04-27 13:00:00+00:00,teste
+E0|2025-04-27|Liverpool|Tottenham,2025-04-27 15:30:00+00:00,teste
+E0|2025-05-01|Nott'm Forest|Brentford,2025-05-01 18:30:00+00:00,teste
+E0|2025-05-02|Man City|Wolves,2025-05-02 19:00:00+00:00,teste
+E0|2025-05-03|Aston Villa|Fulham,2025-05-03 11:30:00+00:00,teste
+E0|2025-05-03|Everton|Ipswich,2025-05-03 14:00:00+00:00,teste
+E0|2025-05-03|Leicester|Southampton,2025-05-03 14:00:00+00:00,teste
+E0|2025-05-03|Arsenal|Bournemouth,2025-05-03 16:30:00+00:00,teste
+E0|2025-05-04|Brentford|Man United,2025-05-04 13:00:00+00:00,teste
+E0|2025-05-04|Brighton|Newcastle,2025-05-04 13:00:00+00:00,teste
+E0|2025-05-04|West Ham|Tottenham,2025-05-04 13:00:00+00:00,teste
+E0|2025-05-04|Chelsea|Liverpool,2025-05-04 15:30:00+00:00,teste
+E0|2025-05-05|Crystal Palace|Nott'm Forest,2025-05-05 19:00:00+00:00,teste
+E0|2025-05-10|Fulham|Everton,2025-05-10 14:00:00+00:00,teste
+E0|2025-05-10|Ipswich|Brentford,2025-05-10 14:00:00+00:00,teste
+E0|2025-05-10|Southampton|Man City,2025-05-10 14:00:00+00:00,teste
+E0|2025-05-10|Wolves|Brighton,2025-05-10 14:00:00+00:00,teste
+E0|2025-05-10|Bournemouth|Aston Villa,2025-05-10 16:30:00+00:00,teste
+E0|2025-05-11|Newcastle|Chelsea,2025-05-11 11:00:00+00:00,teste
+E0|2025-05-11|Man United|West Ham,2025-05-11 13:15:00+00:00,teste
+E0|2025-05-11|Nott'm Forest|Leicester,2025-05-11 13:15:00+00:00,teste
+E0|2025-05-11|Tottenham|Crystal Palace,2025-05-11 13:15:00+00:00,teste
+E0|2025-05-11|Liverpool|Arsenal,2025-05-11 15:30:00+00:00,teste
+E0|2025-05-16|Aston Villa|Tottenham,2025-05-16 18:30:00+00:00,teste
+E0|2025-05-16|Chelsea|Man United,2025-05-16 19:15:00+00:00,teste
+E0|2025-05-18|Everton|Southampton,2025-05-18 11:00:00+00:00,teste
+E0|2025-05-18|West Ham|Nott'm Forest,2025-05-18 13:15:00+00:00,teste
+E0|2025-05-18|Brentford|Fulham,2025-05-18 14:00:00+00:00,teste
+E0|2025-05-18|Leicester|Ipswich,2025-05-18 14:00:00+00:00,teste
+E0|2025-05-18|Arsenal|Newcastle,2025-05-18 15:30:00+00:00,teste
+E0|2025-05-19|Brighton|Liverpool,2025-05-19 19:00:00+00:00,teste
+E0|2025-05-20|Crystal Palace|Wolves,2025-05-20 19:00:00+00:00,teste
+E0|2025-05-20|Man City|Bournemouth,2025-05-20 19:00:00+00:00,teste
+E0|2025-05-25|Bournemouth|Leicester,2025-05-25 15:00:00+00:00,teste
+E0|2025-05-25|Fulham|Man City,2025-05-25 15:00:00+00:00,teste
+E0|2025-05-25|Ipswich|West Ham,2025-05-25 15:00:00+00:00,teste
+E0|2025-05-25|Liverpool|Crystal Palace,2025-05-25 15:00:00+00:00,teste
+E0|2025-05-25|Man United|Aston Villa,2025-05-25 15:00:00+00:00,teste
+E0|2025-05-25|Newcastle|Everton,2025-05-25 15:00:00+00:00,teste
+E0|2025-05-25|Nott'm Forest|Chelsea,2025-05-25 15:00:00+00:00,teste
+E0|2025-05-25|Southampton|Arsenal,2025-05-25 15:00:00+00:00,teste
+E0|2025-05-25|Tottenham|Brighton,2025-05-25 15:00:00+00:00,teste
+E0|2025-05-25|Wolves|Brentford,2025-05-25 15:00:00+00:00,teste

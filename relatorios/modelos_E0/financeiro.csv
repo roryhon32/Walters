@@ -1,0 +1,11 @@
+modelo,fracao_bp,ordens,liquidadas,expiradas,exposicao_max_cent,saldo_final_cent,divisao
+poisson,100,51,22,29,3994,11128,validacao
+poisson,500,10,4,6,4000,12932,validacao
+poisson,1000,5,0,5,4000,10000,validacao
+poisson,1500,4,0,4,4000,10000,validacao
+poisson,2000,3,0,3,4000,10000,validacao
+poisson,100,51,10,41,3994,9727,teste
+poisson,500,10,2,8,4000,10250,teste
+poisson,1000,5,1,4,4000,10948,teste
+poisson,1500,4,1,3,4000,10185,teste
+poisson,2000,3,0,3,4000,10000,teste

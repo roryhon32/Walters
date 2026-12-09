@@ -1,0 +1,77 @@
+{
+  "sport": "futebol",
+  "competition": "E0",
+  "market": "1X2",
+  "period": "FT",
+  "line": "sem_linha",
+  "rules": "90min+acrescimos",
+  "seed": 271828,
+  "stake_mode": "fixa",
+  "paths": 100000,
+  "horizons": [
+    100,
+    500,
+    1000
+  ],
+  "fractions_bp": [
+    100,
+    500,
+    1000,
+    1500,
+    2000
+  ],
+  "engines": [
+    "A",
+    "B",
+    "AB"
+  ],
+  "initial_cents": 10000,
+  "target_cents": 200000,
+  "floor_cents": 100,
+  "min_cents": 50,
+  "event_limit_bp": 3000,
+  "total_limit_bp": 4000,
+  "cost_bp": 0,
+  "anomaly": 0.04,
+  "edge": 0.015,
+  "max_age_minutes": 360,
+  "opportunities_per_bet": 8,
+  "book_size": 32768,
+  "persistent_pp": 1,
+  "refuse_base": 0.01,
+  "void_base": 0.005,
+  "reprice_base": 0.03,
+  "delay_base": 0.04,
+  "scenarios": [
+    [
+      "negativo",
+      -0.04,
+      0
+    ],
+    [
+      "neutro",
+      0,
+      0
+    ],
+    [
+      "positivo",
+      0.04,
+      0
+    ],
+    [
+      "viés_2pp",
+      0,
+      2
+    ],
+    [
+      "viés_5pp",
+      0,
+      5
+    ],
+    [
+      "viés_10pp",
+      0,
+      10
+    ]
+  ]
+}
