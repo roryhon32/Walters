@@ -62,9 +62,17 @@ def validate_results(df, events):
         df[col] = utc(df[col],col)
     if (df.available_at > df.collected_at).any():
         raise ValueError("Resultado coletado antes da publicação")
-    matches = df.merge(events[["event_id","origin","kickoff"]].drop_duplicates(),on="event_id",how="left",suffixes=("","_evento"))
+    event_metadata = events[["event_id", "origin", "kickoff"]].drop_duplicates()
+    event_metadata = event_metadata[event_metadata.event_id.isin(df.event_id)]
+    if event_metadata.event_id.duplicated().any():
+        raise ValueError("Metadados conflitantes para o evento do resultado")
+    if not df.event_id.isin(event_metadata.event_id).all():
+        raise ValueError("Resultado para evento desconhecido")
+    matches = df[["event_id", "origin", "available_at"]].merge(
+        event_metadata, on="event_id", suffixes=("", "_evento"), validate="one_to_one"
+    )
     if (matches.origin != matches.origin_evento).any() or (matches.available_at < matches.kickoff).any():
-        raise ValueError("Origem, evento ou data de divulgação do resultado incompatível")
+        raise ValueError("Origem ou data de divulgação do resultado incompatível")
     return df
 
 
@@ -81,6 +89,7 @@ def football_data(path, cfg):
         raise ValueError("Adaptador Football-Data requer futebol 1X2 no tempo regulamentar")
     source = metadata(path)
     raw = pd.read_csv(path,encoding="utf-8-sig")
+    required(raw, ["Div"])
     if cfg["competition"] not in set(raw.Div):
         raise ValueError(f"Competição {cfg['competition']} ausente no arquivo")
     d = raw[raw.Div == cfg["competition"]].copy()
@@ -120,6 +129,8 @@ def published_results(path, quotes, cfg):
     games, source = football_data(path,cfg)
     if source["origin"] != "historico_observado":
         raise ValueError("Esperado arquivo público de resultados")
+    if "FTR" not in games.columns:
+        raise ValueError("Colunas ausentes: ['FTR']")
     events = validate_quotes(quotes)
     if set(events.origin) != {"acompanhamento_virtual"}:
         raise ValueError("A apuração requer eventos do acompanhamento virtual")

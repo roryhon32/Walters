@@ -2,12 +2,13 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import re
 import sys
 import sqlite3
 import time
 from urllib.request import urlopen
 import pandas as pd
-from .config import BASE, ROOT, load
+from .config import BASE, ROOT, check, load
 from .dados import RESULT, fixtures, published_results
 from .experimento import run
 from .historico import evaluate
@@ -21,6 +22,13 @@ def clock(value):
     return ts
 
 
+def reais_em_centavos(value):
+    if not re.fullmatch(r"[0-9]{1,7}(?:[.,][0-9]{1,2})?", value):
+        raise argparse.ArgumentTypeError("Informe reais com até duas casas decimais, como 50,00.")
+    whole, _, fraction = value.replace(",", ".").partition(".")
+    return 100 * int(whole) + int(fraction.ljust(2, "0"))
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description="Pesquisa esportiva local com banca virtual.")
     parser.add_argument("--config",type=Path,default=BASE,help="JSON com parâmetros ou substituições")
@@ -31,6 +39,10 @@ def main(argv=None):
         return p
     mc = command("simular","Comparar cenários de Monte Carlo sintéticos")
     mc.add_argument("--paths",type=int,help="Substitui o número de trajetórias")
+    mc.add_argument("--saldo-inicial", type=reais_em_centavos, metavar="REAIS",
+                    help="Saldo fictício inicial em reais")
+    mc.add_argument("--meta", type=reais_em_centavos, metavar="REAIS",
+                    help="Saldo fictício que encerra uma trajetória ao ser atingido")
     hist = command("historico","Avaliar as probabilidades no arquivo histórico público")
     hist.add_argument("arquivo",type=Path)
     hist.add_argument("--teste-final",action="store_true")
@@ -107,15 +119,16 @@ def main(argv=None):
                 break
             time.sleep(a.intervalo_min*60)
     elif a.cmd == "simular":
-        if a.paths is not None:
-            if a.paths < 1:
-                raise ValueError("--paths deve ser positivo")
-            cfg["paths"] = a.paths
+        overrides = {"paths": a.paths, "initial_cents": a.saldo_inicial, "target_cents": a.meta}
+        cfg.update({key: value for key, value in overrides.items() if value is not None})
+        try:
+            check(cfg)
+        except ValueError as exc:
+            parser.error(str(exc))
         run(cfg,a.out)
     elif a.cmd == "historico":
         print(pd.DataFrame(evaluate(a.arquivo,cfg,a.out,a.teste_final)).to_string(index=False))
     elif a.cmd == "coletar":
-        import re
         url = a.resultados_url or "https://football-data.co.uk/fixtures.csv"
         if a.resultados_url and not re.fullmatch(r"https://(?:www\.)?football-data\.co\.uk/mmz4281/[0-9]{4}/[A-Z0-9]+\.csv",url):
             raise ValueError("Use o link HTTPS de um CSV de temporada do Football-Data")
