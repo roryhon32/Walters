@@ -1,0 +1,9 @@
+{
+  "initial_cents": 5000,
+  "target_cents": 8000,
+  "paths": 60000,
+  "engines": ["AB"],
+  "fractions_bp": [500],
+  "horizons": [100],
+  "scenarios": [["negativo", -0.04, 0], ["neutro", 0, 0], ["positivo", 0.04, 0]]
+}
