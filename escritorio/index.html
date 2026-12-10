@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Escritório Walters</title>
+<style>
+*{box-sizing:border-box} :root{font-family:system-ui,sans-serif;color:#262f29;background:#f7f4ec}
+body{margin:0} main{max-width:1000px;margin:auto;padding:clamp(20px,5vw,55px)}
+header{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+h1,h2,p{margin:0} h1{font-size:clamp(32px,6vw,55px);letter-spacing:-.07em;line-height:1.1}
+header p{margin-top:9px;color:#556358} .badge{font-weight:650;border:1px solid #c6cdbd;border-radius:20px;padding:8px 13px}
+.office{margin-top:24px;background:#cfdfcb;border:1px solid #abbfa8;border-radius:18px;overflow:hidden;padding:22px}
+.wall{display:flex;gap:8px;justify-content:flex-end;margin-bottom:24px}
+.wall span{width:44px;height:33px;background:#eef5e9;border:4px solid #62907c;border-radius:4px}
+.rooms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.room{appearance:none;font:inherit;color:inherit;cursor:pointer;border:2px solid #a9bfa8;background:#edf2e1;border-radius:13px;padding:12px 6px;min-width:0}
+.room:hover,.room[aria-pressed=true]{border-color:#23624d;background:#fffdf5}
+.room:focus-visible{outline:3px solid #23624d;outline-offset:3px}
+.room strong,.room small{display:block}.room small{margin-top:4px;color:#4e6558}
+.scene{height:115px;position:relative;max-width:138px;margin:auto}
+.desk{position:absolute;bottom:19px;left:10%;width:80%;height:20px;background:#b97954;border:2px solid #653f32;border-radius:4px}
+.desk:after{content:"";position:absolute;top:15px;left:5px;right:5px;border-left:6px solid #653f32;border-right:6px solid #653f32;height:16px}
+.person{position:absolute;width:32px;height:48px;bottom:33px;left:24%;background:var(--shirt);border:2px solid #263332;border-radius:11px 11px 5px 5px}
+.person:before{content:"";position:absolute;top:-26px;left:3px;width:23px;height:26px;background:var(--skin);border:2px solid #312c28;border-top:8px solid var(--hair);border-radius:9px 9px 8px 8px}
+.person:after{content:"";position:absolute;top:-12px;left:10px;width:3px;height:3px;background:#24251d;box-shadow:8px 0 #24251d}
+.screen{position:absolute;bottom:40px;right:15%;width:29px;height:24px;background:#627c8f;border:3px solid #304555;border-radius:3px;box-shadow:0 7px 0 -3px #304555}
+.room:nth-child(1){--shirt:#e4a143;--skin:#bd825d;--hair:#4a3029}
+.room:nth-child(2){--shirt:#4c9c8b;--skin:#efbc92;--hair:#9a532e}
+.room:nth-child(3){--shirt:#8589bc;--skin:#966447;--hair:#2f292a}
+.results{margin-top:18px;padding:22px;background:#fffdf6;border:1px solid #dedbd0;border-radius:16px}
+h2{font-size:22px;letter-spacing:-.04em}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:19px 0}
+.stats strong,.stats span{display:block}.stats strong{font-size:clamp(20px,4vw,33px);letter-spacing:-.055em}.stats span,footer{color:#556358;font-size:13px}
+progress{width:100%;height:14px;accent-color:#28735a} footer{margin-top:15px}
+.projection{margin-top:18px;padding:22px;background:#fffdf6;border:1px solid #dedbd0;border-radius:16px}
+.projection label{display:block;margin:14px 0 6px;font-weight:650}
+.projection input{width:min(100%,250px);font:inherit;padding:9px 12px;border:1px solid #86998a;border-radius:8px;color:inherit;background:white}
+.projection input:focus-visible{outline:2px solid #23624d;outline-offset:2px}
+.projection .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+.projection .stats strong{font-size:clamp(16px,3vw,26px);letter-spacing:-.03em}
+.projection p{font-size:14px;color:#556358}
+.projection [role=status]{min-height:1.2em;margin-top:5px}
+@media(max-width:570px){.projection .stats{grid-template-columns:1fr}.projection{padding:14px}}
+@media(max-width:450px){.office,.results{padding:14px}.rooms{gap:5px}.room{font-size:13px}.screen{right:7%}.person{left:14%}}
+</style>
+<main>
+<header><div><h1>Escritório Walters</h1><p>R$ 50 fictícios → meta de R$ 80</p></div><span class="badge">Simulação</span></header>
+<section class="office" aria-label="Seleção de cenário">
+<div class="wall" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="rooms">
+<button class="room" data-case="negativo" aria-pressed="false" aria-controls="result"><div class="scene" aria-hidden="true"><i class="person"></i><i class="screen"></i><i class="desk"></i></div><strong>Negativo</strong><small>Menos favorável</small></button>
+<button class="room" data-case="neutro" aria-pressed="true" aria-controls="result"><div class="scene" aria-hidden="true"><i class="person"></i><i class="screen"></i><i class="desk"></i></div><strong>Neutro</strong><small>Cenário central</small></button>
+<button class="room" data-case="positivo" aria-pressed="false" aria-controls="result"><div class="scene" aria-hidden="true"><i class="person"></i><i class="screen"></i><i class="desk"></i></div><strong>Positivo</strong><small>Mais favorável</small></button>
+</div>
+</section>
+<section class="results" id="result" aria-live="polite">
+<h2 id="case-title">Cenário neutro</h2>
+<div class="stats">
+<div><strong id="hits">21.119</strong><span>Atingiram R$ 80</span></div>
+<div><strong id="rate">35,20%</strong><span>Taxa de sucesso</span></div>
+<div><strong id="loss">24,51%</strong><span>Passaram abaixo de R$ 25</span></div>
+</div>
+<progress id="meter" aria-label="Percentual de trajetórias que atingiram R$ 80" value="35.1983" max="100"></progress>
+<footer id="comparison">Amostra anterior: 10.497 de 30.000 (34,99%). Atual: 21.119 de 60.000 (35,20%).</footer>
+</section>
+<section class="projection" aria-labelledby="projection-title">
+<h2 id="projection-title">Calculadora de saldo fictício</h2>
+<label for="budget">Saldo inicial fictício (R$)</label>
+<input id="budget" type="text" inputmode="decimal" value="50,00"
+       autocomplete="off" aria-describedby="projection-note projection-status">
+<p id="projection-status" role="status"></p>
+<div class="stats" aria-live="polite">
+<div><strong id="goal">R$ 80,00</strong><span>Meta de +60%</span></div>
+<div><strong id="median">R$ 49,32</strong><span>Saldo final mediano</span></div>
+<div><strong id="range">R$ 17,38 a R$ 86,99</strong><span>Faixa central de 90%</span></div>
+</div>
+<p id="projection-note">Projeção proporcional aos resultados da amostra de R$ 50. Mudar o saldo não roda novas trajetórias.</p>
+</section>
+<footer>60.000 trajetórias sintéticas por cenário, com até 100 entradas liquidadas por trajetória.</footer>
+</main>
+<script>
+const cases = {"negativo":{"loss":0.36691666666666667,"hits":15204,"total":60000,"rate":0.2534,"before":7542},"neutro":{"loss":0.24508333333333332,"hits":21119,"total":60000,"rate":0.3519833333333333,"before":10497},"positivo":{"loss":0.16126666666666667,"hits":26656,"total":60000,"rate":0.44426666666666664,"before":13252}};
+const integer = new Intl.NumberFormat('pt-BR');
+const percent = new Intl.NumberFormat('pt-BR', {style:'percent', minimumFractionDigits:2});
+const reais = new Intl.NumberFormat('pt-BR', {style:'currency',currency:'BRL'});
+const balances = {negativo:[14.01,38.51,85.66],neutro:[17.38,49.32,86.99],positivo:[21.06,62.60,87.75]};
+const rooms = document.querySelectorAll('.room');
+const budget = document.getElementById('budget');
+let selected = 'neutro';
+function updateProjection() {
+  const text = budget.value.trim();
+  const amount = /^[0-9]{1,6}(?:[.,][0-9]{1,2})?$/.test(text)
+    ? Number(text.replace(',', '.')) : 0;
+  const valid = amount > 0;
+  budget.setAttribute('aria-invalid', String(!valid));
+  document.getElementById('projection-status').textContent =
+    valid ? '' : 'Digite um valor acima de zero, com até duas casas decimais.';
+  const [low, median, high] = balances[selected].map(value => reais.format(value * amount / 50));
+  document.getElementById('goal').textContent = valid ? reais.format(amount * 1.6) : '—';
+  document.getElementById('median').textContent = valid ? median : '—';
+  document.getElementById('range').textContent = valid ? low + ' a ' + high : '—';
+}
+function select(name) {
+  selected = name;
+  const scenario = cases[name];
+  for (const room of rooms) room.setAttribute('aria-pressed', String(room.dataset.case === name));
+  document.getElementById('case-title').textContent = 'Cenário ' + name;
+  document.getElementById('hits').textContent = integer.format(scenario.hits);
+  document.getElementById('rate').textContent = percent.format(scenario.rate);
+  document.getElementById('loss').textContent = percent.format(scenario.loss);
+  document.getElementById('meter').value = scenario.rate * 100;
+  document.getElementById('comparison').textContent =
+    'Amostra anterior: ' + integer.format(scenario.before) + ' de 30.000 (' +
+    percent.format(scenario.before / 30000) + '). Atual: ' + integer.format(scenario.hits) +
+    ' de ' + integer.format(scenario.total) + ' (' + percent.format(scenario.rate) + ').';
+  updateProjection();
+}
+for (const room of rooms) room.addEventListener('click', () => select(room.dataset.case));
+budget.addEventListener('input', updateProjection);
+select('neutro');
+</script>
+</html>
