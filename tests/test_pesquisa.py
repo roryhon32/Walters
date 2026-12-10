@@ -110,6 +110,18 @@ def test_reject_invalid(update,err):
         validate_quotes(quotes().assign(**update))
 
 
+def test_results_require_unambiguous_event_metadata():
+    events = validate_quotes(quotes())
+    assert len(validate_results(result(), events)) == 1
+    with pytest.raises(ValueError, match="evento desconhecido"):
+        validate_results(result().assign(event_id="2"), events)
+    conflicting = pd.concat([events, events.iloc[[0]].assign(
+        kickoff=pd.Timestamp("2025-01-01T16:00Z")
+    )])
+    with pytest.raises(ValueError, match="Metadados conflitantes"):
+        validate_results(result(), conflicting)
+
+
 @pytest.mark.parametrize("outcome,expected,action",[("H",12000,"liquidada"),("D",9000,"liquidada"),("V",10000,"anulada")])
 def test_replay_once_per_selection_and_result_time(outcome,expected,action):
     raw = quotes()
