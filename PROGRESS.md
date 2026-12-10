@@ -1,5 +1,19 @@
 # Progresso do laboratório
 
+## Calculadora do escritório virtual · 09/12/2026
+
+O painel em `escritorio/index.html` aceita um saldo fictício e exibe a meta de 60%, a mediana e a faixa central de 90% para o cenário escolhido. A projeção usa a escala proporcional da amostra sintética de R$ 50, com 60.000 trajetórias em cada cenário. A verificação confirmou HTTP 200, troca de cenário, atualização dos valores e rejeição de saldo zero.
+
+## Configuração do saldo virtual pela CLI · 09/12/2026
+
+O comando `simular` aceita saldo inicial e meta em reais com vírgula ou ponto decimal. O teste de ponta a ponta gerou os três cenários com R$ 50 iniciais e meta de R$ 80. Uma meta inferior ao saldo foi rejeitada antes de gerar o relatório. A suíte passou em 56 testes.
+
+## Validação de fontes e eventos · 09/12/2026
+
+A importação identifica CSVs sem as colunas de competição ou resultado esperadas. Cada resultado deve corresponder a um evento conhecido com origem e horário de início inequívocos. Múltiplas observações do mesmo evento continuam válidas quando esses dados coincidem.
+
+Em Windows com Python 3.13.15, `python -m pytest tests -q` passou em 56 testes, incluindo uma regressão de identidade de eventos. `iniciar.ps1 -SemAbrir` gerou `estado/painel.html` offline. A verificação usou exclusivamente o material já arquivado no repositório.
+
 ## Publicação inicial no GitHub · 09/12/2026
 
 A versão preparada para `roryhon32/Walters` inclui os dados públicos e os relatórios de reprodução offline. O primeiro ciclo gera o diretório local `estado/`. Na verificação antes do envio, `python -m pytest tests -q` passou nos 55 testes e `python -m pesquisa --help` listou os comandos do bot.

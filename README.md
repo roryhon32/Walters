@@ -38,6 +38,10 @@ Use um diretório novo em cada experimento. Para uma seleção de modelos difere
 
 ## Executar no PowerShell
 
+Para simular um saldo fictício de R$ 50 com meta de R$ 80, execute
+`./.venv/Scripts/python.exe -m pesquisa simular --saldo-inicial 50 --meta 80 --paths 100 --out relatorios/novo_teste_50`.
+Use uma pasta nova para cada execução. O CSV registra a fração de trajetórias que atingiu a meta em cada cenário.
+
 Na pasta deste projeto, o ambiente `.venv` já está preparado. O experimento completo roda offline com os arquivos incluídos. Somente a obtenção de novas fotografias precisa de internet.
 
 ```powershell
